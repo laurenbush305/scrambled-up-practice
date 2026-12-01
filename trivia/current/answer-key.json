@@ -1,12 +1,13 @@
 {
-  "edition": "2026-11-24",
-  "quizNumber": 656,
-  "sourcePath": "/Wild Heaven/Pub 656/Pub Quiz 656.docx",
+  "edition": "2026-12-01",
+  "quizNumber": 658,
+  "serverId": "pub658-20261201",
+  "sourcePath": "/Wild Heaven/Pub 658/Pub Quiz 658.docx",
   "internetQuestion": {
-    "question": "In the books, the Waterworks are the first destination. In the TV show, outer space comes first. What field trip-based series is that?",
-    "answer": "The Magic School Bus",
+    "question": "In Season 4 of \"Ted Lasso,\" the AFC Richmond gang travels to watch a National Women’s Soccer League game in what city and home to Arrowhead Stadium, for a different kind of football?",
+    "answer": "Kansas City",
     "url": "https://www.dirtysouthtrivia.com/",
-    "verifiedOn": "2026-11-24"
+    "verifiedOn": "2026-12-01"
   },
   "rounds": [
     {
@@ -17,155 +18,165 @@
       "jokerAllowed": true,
       "questions": [
         "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
-        "What Olympic sport uses the lightest ball?",
-        "What tunnel connecting New York and New Jersey under the Hudson River is slightly longer than the Lincoln Tunnel?",
-        "Name one of two countries that start with the letter “A” but do not end with one.",
-        "Nuclear membrane, cytoplasm, and nucleus are parts of a what?",
-        "Khloé Kardashian recently said she needs to form an emotional bond with someone before she feels sexually attracted to them. Which term did she use to describe herself?\nA. Sapiosexual\nB. Pansexual\nC.  Asexual \nD. Demisexual",
-        "Dinosaur bones are just part of it. What’s the general term for what paleontologists study?",
-        "What saying sums up the moral of Aesop’s fable The Tortoise and the Hare?"
+        "Who died in every episode of the cartoon series South Park until season 6?",
+        "What are the two cities in Charles Dickens' 1859 novel A Tale of Two Cities?",
+        "Assam, Darjeeling, and oolong are all types of what?",
+        "What type of lettuce should be used in a classic Caesar Salad?",
+        "Comedian Jon Lovitz is credited with popularizing the phrase “Yeah, that’s the ticket!” in the late 80s on what TV comedy?",
+        "After decades as a pop superstar, who became the first Black woman to win the Grammy for Best Country Album in 2025?",
+        "What cereal’s ads once featured a Crook and a Cop and later Chip the Dog and then Chip the Wolf?"
       ],
       "answers": [
-        "The Magic School Bus",
-        "Table Tennis (Ping Pong) (2.7 grams)",
-        "Holland Tunnel (1.6 miles long)",
-        "Afghanistan/Azerbaijan",
-        "Cell",
-        "D. Demisexual",
-        "Fossils",
-        "Slow and Steady wins the Race"
+        "Kansas City",
+        "Kenny",
+        "Paris and London",
+        "Tea",
+        "Romaine/Cos Lettuce",
+        "SNL",
+        "Beyoncé",
+        "Cookie Crisp"
       ]
     },
     {
       "number": 2,
-      "title": "Video Games Behaving Badly",
+      "title": "Who Invited This Guy?",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
       "questions": [
-        "What 1992 arcade fighting game helped provoke congressional hearings about video game violence?",
-        "Which highly anticipated futuristic role-playing game was temporarily removed from the PlayStation Store after its disastrous 2020 launch?",
-        "What 2016 mobile game prompted safety warnings after players wandered into traffic and trespassed on private property while hunting virtual creatures?",
-        "Which Nintendo console became notorious for players accidentally sending motion controllers flying into televisions after losing their grip?",
-        "What 1982 Atari 2600 game, based on a blockbuster Steven Spielberg movie, was buried in a New Mexico landfill by the hundreds of thousands?",
-        "Which long-running soccer video game series has faced criticism over its Ultimate Team card packs, where players spend real money for random footballers?",
-        "In 1942, New York City Mayor Fiorello La Guardia banned what type of arcade game, claiming it encouraged gambling and juvenile delinquency?",
-        "It’s a virtual mystery container in video games that gives players a random selection of in-game items—often compared to slot machines."
+        "Kevin, Buzz, Ralphie, and Fuller.",
+        "Michelle, Malia, Sasha, and Chelsea.",
+        "Percy, Ginny, Dudley, and Charlie.",
+        "Kendall, Karlie, Kylie, Khloé",
+        "Hilary, Theo, Carlton, and Ashley.",
+        "Kieran, Connor, Kendall, Roman",
+        "D.J., Stephanie, Michelle, and Kimmy.",
+        "Alexander, Bill, Peter, and Gustaf."
       ],
       "answers": [
-        "Mortal Kombat",
-        "Cyberpunk 2077",
-        "Pokémon Go",
-        "Wii",
-        "E.T. the Extra-Terrestrial",
-        "FIFA",
-        "Pinball",
-        "Loot boxes"
+        "Ralphie (He’s a Parker from A Christmas Story, The rest are McCallisters from Home Alone)",
+        "Chelsea (She’s Bill and Hillary Clinton’s daughter; the others are Obamas)",
+        "Dudley (He’s Harry’s cousin on the Dursley side. The others are the Weasleys from Harry Potter.)",
+        "Karlie (The rest are Kris Jenner’s daughters.)",
+        "Theo (He is a Huxtable from The Cosby Show; the others are members of the Banks family from The Fresh Prince of Bel-Air.)",
+        "Kieran (Kieran Culkin plays Roman Roy, The others are Roys from Succession.)",
+        "Kimmy (She’s a Gibbler; the others are The Tanners from Full House.)",
+        "Peter (That’s Peter Sarsgaard, the rest are Stellan Skarsgård’s sons.)"
       ]
     },
     {
       "number": 3,
-      "title": "Florida Man or Florida Fiction?",
+      "title": "Buzzword: Feast",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
       "questions": [
-        "A Florida man is arrested after attempting to pay his speeding ticket with 14 pounds of frozen shrimp.",
-        "A Florida man with a tattoo of Florida on his forehead is arrested after calling 911 for a ride home.",
-        "A Florida man tries to rob a bank using a handwritten note on the back of his own utility bill.",
-        "A Florida man calls 911 to report a drunk driver, then admits the drunk driver is himself.",
-        "A Florida man drove onto a closed beach and straight into the ocean, later telling cops he wanted to surf, and it wasn't his fault that the \"truck don't surf.”",
-        "A Florida man is arrested after attempting to return a lawn mower he stole to Home Depot for store credit.",
-        "A Florida man calls 911 to report his cocaine stolen.",
-        "A Florida Man buys a mask at a gas station to burglarize the bank across the street."
+        "Your cat has rejected the dry food and would now like something from the Gravy Lovers collection. What Purina brand has your cat trained you to buy?",
+        "A freelancer has six assignments due Friday and then no work for a month. What three-word expression describes that cycle?",
+        "A magician pulls the cloth off a covered platter and announces, “_____ on this!” What three words fill in the blank?",
+        "A king serves twelve courses on gold platters. Describe the meal in two words, starting with a six-letter synonym for “extravagant.”",
+        "What chocolate brand did YouTube star MrBeast launch in 2022, initially featuring a million-dollar prize contest?",
+        "In George R. R. Martin’s A Song of Ice and Fire, A Storm of Swords is followed by what novel?",
+        "What’s the title of Ernest Hemingway’s memoir about being young and broke in 1920s Paris? It’s also a term for a religious holiday whose date changes from year to year.",
+        "In the Christmas episode of The Bear called “Fishes,” the Berzattos sit down to what Italian American Christmas Eve tradition?"
       ],
       "answers": [
-        "Fiction",
-        "Florida Man (In 2021, 22-year-old Matthew Leatham was arrested after calling 911 to ask for a ride home.)",
-        "Fiction",
-        "Florida Man (Michael Lester called 911 on New Year's Eve in 2017 to report his own impaired driving.)",
-        "Florida Man",
-        "Florida Fiction",
-        "Florida Fiction (But a Florida man did once called 911 to ask police to verify if the meth he just bought was real, leading to his arrest when it tested positive)",
-        "Florida Man"
+        "Fancy Feast",
+        "Feast or Famine",
+        "Feast Your Eyes",
+        "Lavish Feast",
+        "Feastables",
+        "A Feast for Crows",
+        "A Moveable Feast",
+        "Feast of Seven Fishes"
       ]
     },
     {
       "number": 4,
-      "title": "Pattinson Party",
+      "title": "Snack Autopsy",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Snack",
+      "videoDirectUrlVerified": false,
       "answers": [
-        "Harry Potter and the Goblet of Fire",
-        "Mickey 17",
-        "The Odyssey",
-        "The Lighthouse",
-        "Water for Elephants",
-        "The Batman",
-        "The Twilight Saga: New Moon",
-        "Primetime"
-      ],
-      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Pattinson",
-      "videoDirectUrlVerified": false
+        "Drumstick",
+        "Twinkies",
+        "Whopper",
+        "Butterfinger",
+        "Phish Food (Ben & Jerry’s)",
+        "Twix",
+        "Cinnamon & Brown Sugar Pop Tarts",
+        "Nerds Juicy Gummy Cluster"
+      ]
     },
     {
       "number": 5,
-      "title": "Grand Theft Auto: America’s Most Stolen",
-      "pointsPerCorrect": 1,
-      "maxPoints": 8,
-      "jokerAllowed": true,
-      "requiredEightOfTen": true,
-      "acceptedModels": [
-        "Hyundai Elantra",
-        "Honda Accord",
-        "Hyundai Sonata",
-        "Chevrolet Silverado 1500",
-        "Honda Civic",
-        "Kia Optima",
-        "Ford F-150",
-        "Toyota Camry",
-        "Honda CR-V",
-        "Nissan Altima"
+      "title": "Guess Who",
+      "maxPoints": 10,
+      "jokerAllowed": false,
+      "scoringType": "guessWho",
+      "allowedScores": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
       ],
-      "answerWithTheftCounts": [
-        "Hyundai Elantra – 21,732",
-        "Honda Accord – 17,797",
-        "Hyundai Sonata – 17,687",
-        "Chevrolet Silverado 1500 – 16,764",
-        "Honda Civic – 12,725",
-        "Kia Optima – 11,521",
-        "Ford F-150 – 10,102",
-        "Toyota Camry – 9,833",
-        "Honda CR-V – 9,809",
-        "Nissan Altima – 8,445"
+      "oneGuessPerTeam": true,
+      "clues": [
+        {
+          "points": 10,
+          "question": "In the animated Addams Family movies, I voiced Cousin Itt—who rapped for some reason."
+        },
+        {
+          "points": 8,
+          "question": "I not only coached my son’s youth football team, the Rowland Raiders, in 2005, I helped start a whole league for kids in Los Angeles—The SYFL. "
+        },
+        {
+          "points": 6,
+          "question": "My first solo album went straight to No. 1 on the Billboard 200 in 1993. "
+        },
+        {
+          "points": 4,
+          "question": "NBC sent me to the Paris Olympics in 2024 with my old pal Martha Stewart."
+        },
+        {
+          "points": 2,
+          "question": "One of my first rap hits actually asked you the question you’re trying to answer right now. It was called “Who Am I? (What’s My Name?)”"
+        }
+      ],
+      "answer": "Snoop Dogg",
+      "answers": [
+        "Snoop Dogg"
       ]
     },
     {
       "number": 6,
-      "title": "The Fast and the Curious",
+      "title": "Terrible Directions",
       "pointsPerCorrect": 2,
       "maxPoints": 16,
       "jokerAllowed": true,
       "questions": [
-        "Your stolen Honda turns up in three other Hondas. What two-word term describes the illegal business that took it apart to sell the pieces?",
-        "What kind of sports car, fitted with a flux capacitor, travels through time in Back to the Future?",
-        "What model of Pontiac did The Onion famously depict Joe Biden washing shirtless in his driveway, the same car driven by Burt Reynolds in Smokey and the Bandit?",
-        "In the 1980s TV show Knight Rider, what was the name of David Hasselhoff's talking, crime-fighting car?",
-        "In the Grand Theft Auto series, what fictional city is modeled on New York City?",
-        "What famous gangster's armored 1928 Cadillac was reportedly later used by the U.S. government to protect President Franklin D. Roosevelt?",
-        "What notorious white vehicle was the centerpiece of a televised police chase involving O. J. Simpson in 1994?",
-        "A driver is sitting at a red light when someone threatens them, orders them out, and takes the car. What’s the specific term for that crime?\nCarjacking"
+        "Head north from Chicago to the part of Wisconsin best described as Lake Michigan’s taint. If you can see Lambeau Field, you’re there.",
+        "Drive south from L.A.—if you reach Mexico, you’ve missed the exit. Turn around and find the city where you can spend the afternoon at the zoo or Comic-Con.",
+        "Leave Philadelphia heading east. Cross the Ben Franklin Bridge and follow the signs for the shore. When you get to the Boardwalk, take a left at Park Place. Do not pass go.",
+        "Leave Seattle heading south on I-5. Pass Tacoma, pass Olympia, cross the Columbia River, and meet me at Powell’s.",
+        "Leave Memphis heading east on I-40. When you see a sign for Broadway, take it. If there’s a woman in a cowboy hat celebrating her divorce on a pedal tavern, park wherever you can afford it.",
+        "Leave Jackson, Mississippi, on I-20 west—Ulysses S. Grant wanted to get into this city so badly he waited 47 days.",
+        "Drive southeast from Raleigh until you hit I-95, then head south. Look for a city full of leafy squares and men dressed as bananas.",
+        "Leave Toronto heading south, cross into the States, and follow the smell of hot sauce. If your poncho is soaked and you can’t hear me over the waterfall, you stopped too soon."
       ],
       "answers": [
-        "Chop Shop",
-        "DeLorean",
-        "Pontiac Firebird Trans Am (accept Trans Am)",
-        "KITT",
-        "Liberty City",
-        "Al Capone",
-        "Ford Bronco",
-        "Please turn your pens in with your final answer sheet. It will only help your score."
+        "Green Bay, Wisconsin",
+        "San Diego, California",
+        "Atlantic City, New Jersey",
+        "Portland, Oregon",
+        "Nashville, Tennessee",
+        "Vicksburg, MS",
+        "Savannah, Georgia",
+        "Buffalo, New York"
       ]
     }
   ],
@@ -175,24 +186,23 @@
       "R2",
       "R3",
       "R4",
-      "R5",
       "R6"
     ],
-    "maxPerfectTotal": 72
+    "maxPerfectTotal": 74
   },
   "tiebreaker": {
-    "question": "In what year was the first Grand Theft Auto game released?",
-    "answer": "1997",
+    "question": "How many career singles on Billboard’s Hot 100 does Snoop Dogg have?",
+    "answer": "45",
     "closestWins": true,
     "priceIsRightRules": false
   },
   "optionalMiniGames": [
     {
-      "title": "Grand Theft Auto: Atlanta",
+      "title": "Who are you definitely NOT inviting to your holiday party?",
       "scored": false
     },
     {
-      "title": "GTAVI Soundtrack",
+      "title": "2020s hits",
       "scored": false,
       "trackCount": 10
     }
