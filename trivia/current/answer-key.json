@@ -1,13 +1,13 @@
 {
-  "edition": "2026-12-01",
-  "quizNumber": 658,
-  "serverId": "pub658-20261201",
-  "sourcePath": "/Wild Heaven/Pub 658/Pub Quiz 658.docx",
+  "edition": "2026-12-08",
+  "quizNumber": 660,
+  "serverId": "pub660-20261208",
+  "sourcePath": "/Wild Heaven/Pub 660/Pub Quiz 660.docx",
   "internetQuestion": {
-    "question": "In Season 4 of \"Ted Lasso,\" the AFC Richmond gang travels to watch a National Women’s Soccer League game in what city and home to Arrowhead Stadium, for a different kind of football?",
-    "answer": "Kansas City",
+    "question": "The 37-foot-tall left-field wall nicknamed the Green Monster has tormented right-handed hitters and delighted souvenir hunters for decades at what Major League Baseball stadium?",
+    "answer": "Fenway Park",
     "url": "https://www.dirtysouthtrivia.com/",
-    "verifiedOn": "2026-12-01"
+    "verifiedOn": "2026-12-08"
   },
   "rounds": [
     {
@@ -18,165 +18,147 @@
       "jokerAllowed": true,
       "questions": [
         "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
-        "Who died in every episode of the cartoon series South Park until season 6?",
-        "What are the two cities in Charles Dickens' 1859 novel A Tale of Two Cities?",
-        "Assam, Darjeeling, and oolong are all types of what?",
-        "What type of lettuce should be used in a classic Caesar Salad?",
-        "Comedian Jon Lovitz is credited with popularizing the phrase “Yeah, that’s the ticket!” in the late 80s on what TV comedy?",
-        "After decades as a pop superstar, who became the first Black woman to win the Grammy for Best Country Album in 2025?",
-        "What cereal’s ads once featured a Crook and a Cop and later Chip the Dog and then Chip the Wolf?"
+        "Which MLB franchise ended a 26-year championship drought by winning the 2021 World Series?",
+        "By what 4-letter name is U2’s frontman Paul Hewson better known?",
+        "In the equation E=MC², what does the C stand for?",
+        "What former Outkast member earned a 2025 Album of the Year nomination for New Blue Sun, an almost entirely instrumental project heavy on woodwinds rather than rapping?",
+        "According to Guinness World Records, the word with the most synonyms in the English language has 3,045 ways to describe someone who’s what? A. Broke B. Angry C. Tired D. Drunk",
+        "You won’t find a statue of Babe Ruth outside of Yankee Stadium or Fenway Park, but outside Camden Yards in what East Coast city?",
+        "What Killers song made Spotify Wrapped’s Top 10 songs list this year, despite being 22 years old?"
       ],
       "answers": [
-        "Kansas City",
-        "Kenny",
-        "Paris and London",
-        "Tea",
-        "Romaine/Cos Lettuce",
-        "SNL",
-        "Beyoncé",
-        "Cookie Crisp"
+        "Fenway Park",
+        "Atlanta Braves",
+        "Bono",
+        "The Speed of Light",
+        "André 3000",
+        "D. Drunk",
+        "Baltimore",
+        "Mr. Brightside"
       ]
     },
     {
       "number": 2,
-      "title": "Who Invited This Guy?",
+      "title": "Find the Connection",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
       "questions": [
-        "Kevin, Buzz, Ralphie, and Fuller.",
-        "Michelle, Malia, Sasha, and Chelsea.",
-        "Percy, Ginny, Dudley, and Charlie.",
-        "Kendall, Karlie, Kylie, Khloé",
-        "Hilary, Theo, Carlton, and Ashley.",
-        "Kieran, Connor, Kendall, Roman",
-        "D.J., Stephanie, Michelle, and Kimmy.",
-        "Alexander, Bill, Peter, and Gustaf."
+        "What musical artist’s first #1 solo hit was at age 14, singing the title track to Ben, a 1972 horror movie about a boy and his pet rat?",
+        "What brand of toy building logs was invented by John Lloyd Wright, son of architect Frank Lloyd Wright, in the 1910s?",
+        "What diner breakfast, also called a Western omelet, is traditionally filled with diced ham, onions, and green bell peppers?",
+        "In what 1995 comedy does Adam Sandler repeat grades one through twelve to prove he can take over his father’s hotel business?",
+        "What talking cat from Sabrina the Teenage Witch shares his name with a Massachusetts town where witchcraft accusations spiraled out of control in 1692?",
+        "What pro wrestler chugged beer in the ring, drove a Zamboni into an arena, and invited fans to give him a “Hell yeah”?",
+        "What Hollywood film studio's logo features a woman holding a torch against a backdrop of clouds?",
+        "Find the Connection"
       ],
       "answers": [
-        "Ralphie (He’s a Parker from A Christmas Story, The rest are McCallisters from Home Alone)",
-        "Chelsea (She’s Bill and Hillary Clinton’s daughter; the others are Obamas)",
-        "Dudley (He’s Harry’s cousin on the Dursley side. The others are the Weasleys from Harry Potter.)",
-        "Karlie (The rest are Kris Jenner’s daughters.)",
-        "Theo (He is a Huxtable from The Cosby Show; the others are members of the Banks family from The Fresh Prince of Bel-Air.)",
-        "Kieran (Kieran Culkin plays Roman Roy, The others are Roys from Succession.)",
-        "Kimmy (She’s a Gibbler; the others are The Tanners from Full House.)",
-        "Peter (That’s Peter Sarsgaard, the rest are Stellan Skarsgård’s sons.)"
+        "Michael Jackson",
+        "Lincoln Logs",
+        "Denver Omelet",
+        "Billy Madison",
+        "Salem",
+        "Stone Cold Steve Austin",
+        "Columbia Pictures",
+        "State Capitals"
       ]
     },
     {
       "number": 3,
-      "title": "Buzzword: Feast",
+      "title": "Before & After",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
       "questions": [
-        "Your cat has rejected the dry food and would now like something from the Gravy Lovers collection. What Purina brand has your cat trained you to buy?",
-        "A freelancer has six assignments due Friday and then no work for a month. What three-word expression describes that cycle?",
-        "A magician pulls the cloth off a covered platter and announces, “_____ on this!” What three words fill in the blank?",
-        "A king serves twelve courses on gold platters. Describe the meal in two words, starting with a six-letter synonym for “extravagant.”",
-        "What chocolate brand did YouTube star MrBeast launch in 2022, initially featuring a million-dollar prize contest?",
-        "In George R. R. Martin’s A Song of Ice and Fire, A Storm of Swords is followed by what novel?",
-        "What’s the title of Ernest Hemingway’s memoir about being young and broke in 1920s Paris? It’s also a term for a religious holiday whose date changes from year to year.",
-        "In the Christmas episode of The Bear called “Fishes,” the Berzattos sit down to what Italian American Christmas Eve tradition?"
+        "What mashup combines the 1992 Tom Cruise courtroom drama with the Australian band behind “Down Under”?",
+        "What mashup combines the Star Wars sequel in which Luke learns the truth about Vader with the boy band behind “I Want It That Way”?",
+        "What mashup combines Tom Cruise’s spy franchise with the plant-based burger that has made carnivores suspicious?",
+        "What mashup combines Jim Carrey’s reality-TV satire with Jerry Maguire’s most-quoted demand?",
+        "What mashup combines HBO’s fungal-apocalypse drama with the celebrity magazine found in checkout lines?",
+        "What mashup combines Matt Damon’s amnesiac spy franchise with a crime involving stolen personal information?",
+        "What mashup combines Christian Bale’s post-apocalyptic Terminator movie with the charity known for red kettles?",
+        "What mashup combines the third Matrix film with the unit used to measure an engine’s speed?"
       ],
       "answers": [
-        "Fancy Feast",
-        "Feast or Famine",
-        "Feast Your Eyes",
-        "Lavish Feast",
-        "Feastables",
-        "A Feast for Crows",
-        "A Moveable Feast",
-        "Feast of Seven Fishes"
+        "A Few Good Men at Work",
+        "The Empire Strikes Backstreet Boys",
+        "Mission: Impossible Burger",
+        "The Truman Show Me the Money",
+        "The Last of Us Weekly",
+        "The Bourne Identity Theft",
+        "Terminator Salvation Army",
+        "The Matrix Revolutions Per Minute"
       ]
     },
     {
       "number": 4,
-      "title": "Snack Autopsy",
+      "title": "Raising Caine",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
-      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Snack",
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Caine",
       "videoDirectUrlVerified": false,
       "answers": [
-        "Drumstick",
-        "Twinkies",
-        "Whopper",
-        "Butterfinger",
-        "Phish Food (Ben & Jerry’s)",
-        "Twix",
-        "Cinnamon & Brown Sugar Pop Tarts",
-        "Nerds Juicy Gummy Cluster"
+        "The Muppet Christmas Carol",
+        "Miss Congeniality",
+        "Austin Powers in Goldmember",
+        "Children of Men",
+        "The Prestige",
+        "The Dark Knight (count any of the trilogy)",
+        "Hannah and Her Sisters",
+        "Interstellar"
       ]
     },
     {
       "number": 5,
-      "title": "Guess Who",
-      "maxPoints": 10,
-      "jokerAllowed": false,
-      "scoringType": "guessWho",
-      "allowedScores": [
-        0,
-        2,
-        4,
-        6,
-        8,
-        10
-      ],
-      "oneGuessPerTeam": true,
-      "clues": [
-        {
-          "points": 10,
-          "question": "In the animated Addams Family movies, I voiced Cousin Itt—who rapped for some reason."
-        },
-        {
-          "points": 8,
-          "question": "I not only coached my son’s youth football team, the Rowland Raiders, in 2005, I helped start a whole league for kids in Los Angeles—The SYFL. "
-        },
-        {
-          "points": 6,
-          "question": "My first solo album went straight to No. 1 on the Billboard 200 in 1993. "
-        },
-        {
-          "points": 4,
-          "question": "NBC sent me to the Paris Olympics in 2024 with my old pal Martha Stewart."
-        },
-        {
-          "points": 2,
-          "question": "One of my first rap hits actually asked you the question you’re trying to answer right now. It was called “Who Am I? (What’s My Name?)”"
-        }
-      ],
-      "answer": "Snoop Dogg",
+      "title": "Marvel Mouths",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "scoringType": "chooseAny",
+      "requiredAnswers": 8,
+      "acceptedAnswerCount": 10,
+      "prompt": "We’re looking for eight of the ten characters with the most lines in a study of 18 MCU movies, from Iron Man to Avengers: Endgame. Character names and superhero aliases both count. NOTE: the study skipped four movies: The Incredible Hulk, the first Guardians of the Galaxy, Doctor Strange, and Ant-Man and the Wasp.",
       "answers": [
-        "Snoop Dogg"
-      ]
+        "Tony Stark / Iron Man",
+        "Steve Rogers / Captain America",
+        "Thor",
+        "Peter Parker / Spider-Man",
+        "Natasha Romanoff / Black Widow",
+        "Pepper Potts",
+        "Bruce Banner / Hulk",
+        "Nick Fury",
+        "Loki",
+        "Scott Lang / Ant-Man"
+      ],
+      "sourceUrl": "https://github.com/prestondunton/marvel-dialogue-nlp/blob/master/data/characters.csv"
     },
     {
       "number": 6,
-      "title": "Terrible Directions",
+      "title": "Seeing Red",
       "pointsPerCorrect": 2,
       "maxPoints": 16,
-      "jokerAllowed": true,
+      "jokerAllowed": false,
       "questions": [
-        "Head north from Chicago to the part of Wisconsin best described as Lake Michigan’s taint. If you can see Lambeau Field, you’re there.",
-        "Drive south from L.A.—if you reach Mexico, you’ve missed the exit. Turn around and find the city where you can spend the afternoon at the zoo or Comic-Con.",
-        "Leave Philadelphia heading east. Cross the Ben Franklin Bridge and follow the signs for the shore. When you get to the Boardwalk, take a left at Park Place. Do not pass go.",
-        "Leave Seattle heading south on I-5. Pass Tacoma, pass Olympia, cross the Columbia River, and meet me at Powell’s.",
-        "Leave Memphis heading east on I-40. When you see a sign for Broadway, take it. If there’s a woman in a cowboy hat celebrating her divorce on a pedal tavern, park wherever you can afford it.",
-        "Leave Jackson, Mississippi, on I-20 west—Ulysses S. Grant wanted to get into this city so badly he waited 47 days.",
-        "Drive southeast from Raleigh until you hit I-95, then head south. Look for a city full of leafy squares and men dressed as bananas.",
-        "Leave Toronto heading south, cross into the States, and follow the smell of hot sauce. If your poncho is soaked and you can’t hear me over the waterfall, you stopped too soon."
+        "What playground game involves two teams linking arms while one side calls out a player and attempts to break through the opposing team's chain?",
+        "Originating in Iowa during the 1870s, which apple became a supermarket staple thanks to its sweet flavor and glossy skin?",
+        "Located near Denver and surrounded by enormous sandstone formations, what Colorado concert venue has hosted performers ranging from The Beatles to Wide Spread Panic?",
+        "Which body of water separates northeastern Africa from the Arabian Peninsula and is connected to the Mediterranean by the Suez Canal?",
+        "Rockstar Games released what 2010 open-world western video game featuring former outlaw John Marston, who is forced to track down members of his old gang?",
+        "Every October, the Texas Longhorns and Oklahoma Sooners meet at the Cotton Bowl during the State Fair of Texas. What is this annual college football rivalry called?",
+        "Which Tom Clancy novel, adapted into a 1990 film starring Sean Connery and Alec Baldwin, follows a Soviet submarine captain attempting to defect to the United States?",
+        "What two-word expression describes a misleading clue or irrelevant detail planted to distract someone from the actual issue?"
       ],
       "answers": [
-        "Green Bay, Wisconsin",
-        "San Diego, California",
-        "Atlantic City, New Jersey",
-        "Portland, Oregon",
-        "Nashville, Tennessee",
-        "Vicksburg, MS",
-        "Savannah, Georgia",
-        "Buffalo, New York"
+        "Red Rover",
+        "Red Delicious",
+        "Red Rocks Amphitheatre",
+        "Red Sea",
+        "Red Dead Redemption",
+        "Red River Rivalry",
+        "The Hunt for Red October",
+        "Red Herring"
       ]
     }
   ],
@@ -186,23 +168,26 @@
       "R2",
       "R3",
       "R4",
+      "R5"
+    ],
+    "notAllowed": [
       "R6"
     ],
-    "maxPerfectTotal": 74
+    "maxPerfectTotal": 64
   },
   "tiebreaker": {
-    "question": "How many career singles on Billboard’s Hot 100 does Snoop Dogg have?",
-    "answer": "45",
+    "question": "How many dogs in NYC are named Samosa?",
+    "answer": "16",
     "closestWins": true,
     "priceIsRightRules": false
   },
   "optionalMiniGames": [
     {
-      "title": "Who are you definitely NOT inviting to your holiday party?",
+      "title": "Your 2026 Wrapped",
       "scored": false
     },
     {
-      "title": "2020s hits",
+      "title": "Music · R&B",
       "scored": false,
       "trackCount": 10
     }

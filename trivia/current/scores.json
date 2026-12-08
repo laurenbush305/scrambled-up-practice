@@ -1,37 +1,6 @@
 {
-  "serverId": "pub658-20261201",
-  "revision": 4,
-  "updatedAt": "2026-12-02T01:01:43.281Z",
-  "teams": [
-    {
-      "name": "She's From Epiphany",
-      "joker": "R4",
-      "r1": 6,
-      "r2": 5,
-      "r3": 5,
-      "r4": 8,
-      "r5": 4,
-      "r6": 10
-    },
-    {
-      "name": "Inspector Clouseau",
-      "joker": "R6",
-      "r1": 2,
-      "r2": 3,
-      "r3": 0,
-      "r4": 0,
-      "r5": 4,
-      "r6": 0
-    },
-    {
-      "name": "101 Answers",
-      "joker": "R2",
-      "r1": 6,
-      "r2": 5,
-      "r3": 4,
-      "r4": 8,
-      "r5": 6,
-      "r6": 10
-    }
-  ]
+  "serverId": "pub660-20261208",
+  "revision": 1,
+  "updatedAt": "2026-12-08T16:19:53.574Z",
+  "teams": []
 }

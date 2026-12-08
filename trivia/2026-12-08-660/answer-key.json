@@ -1,0 +1,195 @@
+{
+  "edition": "2026-12-08",
+  "quizNumber": 660,
+  "serverId": "pub660-20261208",
+  "sourcePath": "/Wild Heaven/Pub 660/Pub Quiz 660.docx",
+  "internetQuestion": {
+    "question": "The 37-foot-tall left-field wall nicknamed the Green Monster has tormented right-handed hitters and delighted souvenir hunters for decades at what Major League Baseball stadium?",
+    "answer": "Fenway Park",
+    "url": "https://www.dirtysouthtrivia.com/",
+    "verifiedOn": "2026-12-08"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "title": "Random",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
+        "Which MLB franchise ended a 26-year championship drought by winning the 2021 World Series?",
+        "By what 4-letter name is U2’s frontman Paul Hewson better known?",
+        "In the equation E=MC², what does the C stand for?",
+        "What former Outkast member earned a 2025 Album of the Year nomination for New Blue Sun, an almost entirely instrumental project heavy on woodwinds rather than rapping?",
+        "According to Guinness World Records, the word with the most synonyms in the English language has 3,045 ways to describe someone who’s what? A. Broke B. Angry C. Tired D. Drunk",
+        "You won’t find a statue of Babe Ruth outside of Yankee Stadium or Fenway Park, but outside Camden Yards in what East Coast city?",
+        "What Killers song made Spotify Wrapped’s Top 10 songs list this year, despite being 22 years old?"
+      ],
+      "answers": [
+        "Fenway Park",
+        "Atlanta Braves",
+        "Bono",
+        "The Speed of Light",
+        "André 3000",
+        "D. Drunk",
+        "Baltimore",
+        "Mr. Brightside"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Find the Connection",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "What musical artist’s first #1 solo hit was at age 14, singing the title track to Ben, a 1972 horror movie about a boy and his pet rat?",
+        "What brand of toy building logs was invented by John Lloyd Wright, son of architect Frank Lloyd Wright, in the 1910s?",
+        "What diner breakfast, also called a Western omelet, is traditionally filled with diced ham, onions, and green bell peppers?",
+        "In what 1995 comedy does Adam Sandler repeat grades one through twelve to prove he can take over his father’s hotel business?",
+        "What talking cat from Sabrina the Teenage Witch shares his name with a Massachusetts town where witchcraft accusations spiraled out of control in 1692?",
+        "What pro wrestler chugged beer in the ring, drove a Zamboni into an arena, and invited fans to give him a “Hell yeah”?",
+        "What Hollywood film studio's logo features a woman holding a torch against a backdrop of clouds?",
+        "Find the Connection"
+      ],
+      "answers": [
+        "Michael Jackson",
+        "Lincoln Logs",
+        "Denver Omelet",
+        "Billy Madison",
+        "Salem",
+        "Stone Cold Steve Austin",
+        "Columbia Pictures",
+        "State Capitals"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Before & After",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "What mashup combines the 1992 Tom Cruise courtroom drama with the Australian band behind “Down Under”?",
+        "What mashup combines the Star Wars sequel in which Luke learns the truth about Vader with the boy band behind “I Want It That Way”?",
+        "What mashup combines Tom Cruise’s spy franchise with the plant-based burger that has made carnivores suspicious?",
+        "What mashup combines Jim Carrey’s reality-TV satire with Jerry Maguire’s most-quoted demand?",
+        "What mashup combines HBO’s fungal-apocalypse drama with the celebrity magazine found in checkout lines?",
+        "What mashup combines Matt Damon’s amnesiac spy franchise with a crime involving stolen personal information?",
+        "What mashup combines Christian Bale’s post-apocalyptic Terminator movie with the charity known for red kettles?",
+        "What mashup combines the third Matrix film with the unit used to measure an engine’s speed?"
+      ],
+      "answers": [
+        "A Few Good Men at Work",
+        "The Empire Strikes Backstreet Boys",
+        "Mission: Impossible Burger",
+        "The Truman Show Me the Money",
+        "The Last of Us Weekly",
+        "The Bourne Identity Theft",
+        "Terminator Salvation Army",
+        "The Matrix Revolutions Per Minute"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Raising Caine",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Caine",
+      "videoDirectUrlVerified": false,
+      "answers": [
+        "The Muppet Christmas Carol",
+        "Miss Congeniality",
+        "Austin Powers in Goldmember",
+        "Children of Men",
+        "The Prestige",
+        "The Dark Knight (count any of the trilogy)",
+        "Hannah and Her Sisters",
+        "Interstellar"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Marvel Mouths",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "scoringType": "chooseAny",
+      "requiredAnswers": 8,
+      "acceptedAnswerCount": 10,
+      "prompt": "We’re looking for eight of the ten characters with the most lines in a study of 18 MCU movies, from Iron Man to Avengers: Endgame. Character names and superhero aliases both count. NOTE: the study skipped four movies: The Incredible Hulk, the first Guardians of the Galaxy, Doctor Strange, and Ant-Man and the Wasp.",
+      "answers": [
+        "Tony Stark / Iron Man",
+        "Steve Rogers / Captain America",
+        "Thor",
+        "Peter Parker / Spider-Man",
+        "Natasha Romanoff / Black Widow",
+        "Pepper Potts",
+        "Bruce Banner / Hulk",
+        "Nick Fury",
+        "Loki",
+        "Scott Lang / Ant-Man"
+      ],
+      "sourceUrl": "https://github.com/prestondunton/marvel-dialogue-nlp/blob/master/data/characters.csv"
+    },
+    {
+      "number": 6,
+      "title": "Seeing Red",
+      "pointsPerCorrect": 2,
+      "maxPoints": 16,
+      "jokerAllowed": false,
+      "questions": [
+        "What playground game involves two teams linking arms while one side calls out a player and attempts to break through the opposing team's chain?",
+        "Originating in Iowa during the 1870s, which apple became a supermarket staple thanks to its sweet flavor and glossy skin?",
+        "Located near Denver and surrounded by enormous sandstone formations, what Colorado concert venue has hosted performers ranging from The Beatles to Wide Spread Panic?",
+        "Which body of water separates northeastern Africa from the Arabian Peninsula and is connected to the Mediterranean by the Suez Canal?",
+        "Rockstar Games released what 2010 open-world western video game featuring former outlaw John Marston, who is forced to track down members of his old gang?",
+        "Every October, the Texas Longhorns and Oklahoma Sooners meet at the Cotton Bowl during the State Fair of Texas. What is this annual college football rivalry called?",
+        "Which Tom Clancy novel, adapted into a 1990 film starring Sean Connery and Alec Baldwin, follows a Soviet submarine captain attempting to defect to the United States?",
+        "What two-word expression describes a misleading clue or irrelevant detail planted to distract someone from the actual issue?"
+      ],
+      "answers": [
+        "Red Rover",
+        "Red Delicious",
+        "Red Rocks Amphitheatre",
+        "Red Sea",
+        "Red Dead Redemption",
+        "Red River Rivalry",
+        "The Hunt for Red October",
+        "Red Herring"
+      ]
+    }
+  ],
+  "joker": {
+    "allowedRounds": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "notAllowed": [
+      "R6"
+    ],
+    "maxPerfectTotal": 64
+  },
+  "tiebreaker": {
+    "question": "How many dogs in NYC are named Samosa?",
+    "answer": "16",
+    "closestWins": true,
+    "priceIsRightRules": false
+  },
+  "optionalMiniGames": [
+    {
+      "title": "Your 2026 Wrapped",
+      "scored": false
+    },
+    {
+      "title": "Music · R&B",
+      "scored": false,
+      "trackCount": 10
+    }
+  ]
+}
