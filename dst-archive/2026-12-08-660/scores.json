@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 8,
-  "updatedAt": "2026-12-09T00:37:59.373Z",
+  "revision": 9,
+  "updatedAt": "2026-12-09T00:39:18.613Z",
   "teams": [
     {
       "name": "She's From Epiphany",
@@ -37,7 +37,7 @@
       "name": "Bass Professionals",
       "joker": "R1",
       "r1": 5,
-      "r2": null,
+      "r2": 4,
       "r3": null,
       "r4": null,
       "r5": null,
