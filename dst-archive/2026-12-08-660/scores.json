@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 3,
-  "updatedAt": "2026-12-09T00:26:33.179Z",
+  "revision": 4,
+  "updatedAt": "2026-12-09T00:27:26.964Z",
   "teams": [
     {
       "name": "She's From Epiphany",
@@ -15,6 +15,16 @@
     },
     {
       "name": "Quizter Rogers Neighborhood",
+      "joker": "",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Smart Bunnies",
       "joker": "",
       "r1": 6,
       "r2": null,
