@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 10,
-  "updatedAt": "2026-12-09T00:40:51.523Z",
+  "revision": 11,
+  "updatedAt": "2026-12-09T00:43:22.659Z",
   "teams": [
     {
       "name": "She's From Epiphany",
@@ -47,7 +47,7 @@
       "name": "The Tres Leches",
       "joker": "",
       "r1": 5,
-      "r2": null,
+      "r2": 3,
       "r3": null,
       "r4": null,
       "r5": null,
