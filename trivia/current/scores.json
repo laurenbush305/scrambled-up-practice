@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 12,
-  "updatedAt": "2026-12-09T00:52:30.067Z",
+  "revision": 13,
+  "updatedAt": "2026-12-09T00:52:35.394Z",
   "teams": [
     {
       "name": "She's From Epiphany",
@@ -28,7 +28,7 @@
       "joker": "R2",
       "r1": 6,
       "r2": 8,
-      "r3": null,
+      "r3": 8,
       "r4": null,
       "r5": null,
       "r6": null
