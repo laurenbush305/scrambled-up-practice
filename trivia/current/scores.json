@@ -1,12 +1,22 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 2,
-  "updatedAt": "2026-12-09T00:18:00Z",
+  "revision": 3,
+  "updatedAt": "2026-12-09T00:26:33.179Z",
   "teams": [
     {
       "name": "She's From Epiphany",
       "joker": "R1",
       "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Quizter Rogers Neighborhood",
+      "joker": "",
+      "r1": 6,
       "r2": null,
       "r3": null,
       "r4": null,
