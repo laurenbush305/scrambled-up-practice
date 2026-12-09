@@ -1,7 +1,7 @@
 {
-  "edition": "2026-12-08",
+  "edition": "2026-12-09",
   "quizNumber": 660,
-  "serverId": "pub660-20261208",
+  "serverId": "pub660-20261209-closecompany",
   "sourcePath": "/Wild Heaven/Pub 660/Pub Quiz 660.docx",
   "internetQuestion": {
     "question": "The 37-foot-tall left-field wall nicknamed the Green Monster has tormented right-handed hitters and delighted souvenir hunters for decades at what Major League Baseball stadium?",
@@ -191,5 +191,7 @@
       "scored": false,
       "trackCount": 10
     }
-  ]
+  ],
+  "venue": "Close Company",
+  "packetNote": "Existing weekly Pub 660 packet retained for the Wednesday session; verify against venue assignment before grading."
 }
