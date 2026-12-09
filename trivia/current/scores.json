@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261208",
-  "revision": 6,
-  "updatedAt": "2026-12-09T00:28:46.260Z",
+  "revision": 7,
+  "updatedAt": "2026-12-09T00:37:23.499Z",
   "teams": [
     {
       "name": "She's From Epiphany",
@@ -25,9 +25,9 @@
     },
     {
       "name": "Smart Bunnies",
-      "joker": "",
+      "joker": "R2",
       "r1": 6,
-      "r2": null,
+      "r2": 8,
       "r3": null,
       "r4": null,
       "r5": null,
