@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 13,
-  "updatedAt": "2026-12-10T01:23:57.501Z",
+  "revision": 14,
+  "updatedAt": "2026-12-10T01:25:09.301Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -15,10 +15,10 @@
     },
     {
       "name": "O Trivia Rodrigo",
-      "joker": null,
+      "joker": "R3",
       "r1": 4,
       "r2": 5,
-      "r3": null,
+      "r3": 5,
       "r4": null,
       "r5": null,
       "r6": null
@@ -48,7 +48,7 @@
       "joker": null,
       "r1": 4,
       "r2": 5,
-      "r3": null,
+      "r3": 5,
       "r4": null,
       "r5": null,
       "r6": null
