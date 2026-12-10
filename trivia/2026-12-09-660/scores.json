@@ -1,6 +1,47 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 1,
-  "updatedAt": "2026-12-09T23:38:00.000Z",
-  "teams": []
+  "revision": 4,
+  "updatedAt": "2026-12-10T00:45:46.971Z",
+  "teams": [
+    {
+      "name": "Ladies Who Brunch",
+      "joker": null,
+      "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Otrivia Rodrigo",
+      "joker": null,
+      "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "We Outside Women",
+      "joker": null,
+      "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Bees",
+      "joker": null,
+      "r1": 5,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    }
+  ]
 }
