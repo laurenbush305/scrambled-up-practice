@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 22,
-  "updatedAt": "2026-12-10T02:06:52.079Z",
+  "revision": 23,
+  "updatedAt": "2026-12-10T02:07:46.118Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -21,7 +21,7 @@
       "r3": 5,
       "r4": 4,
       "r5": 5,
-      "r6": null
+      "r6": 12
     },
     {
       "name": "We Outside Women",
