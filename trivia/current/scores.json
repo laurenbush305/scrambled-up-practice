@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 17,
-  "updatedAt": "2026-12-10T01:39:35.357Z",
+  "revision": 18,
+  "updatedAt": "2026-12-10T01:40:27.501Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -9,7 +9,7 @@
       "r1": 4,
       "r2": 6,
       "r3": 8,
-      "r4": null,
+      "r4": 6,
       "r5": null,
       "r6": null
     },
@@ -55,11 +55,11 @@
     },
     {
       "name": "Cuck Cuck Goose",
-      "joker": null,
+      "joker": "R4",
       "r1": 2,
       "r2": 3,
       "r3": 1,
-      "r4": null,
+      "r4": 4,
       "r5": null,
       "r6": null
     }
