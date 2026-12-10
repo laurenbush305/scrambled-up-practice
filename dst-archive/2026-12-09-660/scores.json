@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 10,
-  "updatedAt": "2026-12-10T01:07:06.920Z",
+  "revision": 11,
+  "updatedAt": "2026-12-10T01:09:03.077Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -17,7 +17,7 @@
       "name": "O Trivia Rodrigo",
       "joker": null,
       "r1": 4,
-      "r2": null,
+      "r2": 5,
       "r3": null,
       "r4": null,
       "r5": null,
@@ -47,7 +47,7 @@
       "name": "JPT",
       "joker": null,
       "r1": 4,
-      "r2": null,
+      "r2": 5,
       "r3": null,
       "r4": null,
       "r5": null,
@@ -57,7 +57,7 @@
       "name": "Cuck Cuck Goose",
       "joker": null,
       "r1": 2,
-      "r2": null,
+      "r2": 3,
       "r3": null,
       "r4": null,
       "r5": null,
