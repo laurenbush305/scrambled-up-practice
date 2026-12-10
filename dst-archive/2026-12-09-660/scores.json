@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 6,
-  "updatedAt": "2026-12-10T00:49:07.757Z",
+  "revision": 7,
+  "updatedAt": "2026-12-10T00:49:40.672Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -14,7 +14,7 @@
       "r6": null
     },
     {
-      "name": "Otrivia Rodrigo",
+      "name": "O Trivia Rodrigo",
       "joker": null,
       "r1": 4,
       "r2": null,
@@ -54,7 +54,7 @@
       "r6": null
     },
     {
-      "name": "Fuck With Grace",
+      "name": "Cuck Cuck Goose",
       "joker": null,
       "r1": 2,
       "r2": null,
