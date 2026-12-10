@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 5,
-  "updatedAt": "2026-12-10T00:46:23.371Z",
+  "revision": 6,
+  "updatedAt": "2026-12-10T00:49:07.757Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -47,6 +47,16 @@
       "name": "JPT",
       "joker": null,
       "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Fuck With Grace",
+      "joker": null,
+      "r1": 2,
       "r2": null,
       "r3": null,
       "r4": null,
