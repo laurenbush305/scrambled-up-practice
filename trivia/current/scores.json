@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261209-closecompany",
-  "revision": 16,
-  "updatedAt": "2026-12-10T01:38:37.681Z",
+  "revision": 17,
+  "updatedAt": "2026-12-10T01:39:35.357Z",
   "teams": [
     {
       "name": "Ladies Who Brunch",
@@ -29,7 +29,7 @@
       "r1": 5,
       "r2": 4,
       "r3": 6,
-      "r4": null,
+      "r4": 4,
       "r5": null,
       "r6": null
     },
