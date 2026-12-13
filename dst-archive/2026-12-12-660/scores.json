@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 3,
-  "updatedAt": "2026-12-13T00:26:01.412Z",
+  "revision": 4,
+  "updatedAt": "2026-12-13T00:26:07.953Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -17,6 +17,17 @@
     {
       "name": "Fear the Ranch Water",
       "joker": "",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "As Many Reindeer As Possible (AMRAP)",
+      "joker": "R1",
       "r1": 7,
       "r2": null,
       "r3": null,
