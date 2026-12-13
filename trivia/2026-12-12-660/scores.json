@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 21,
-  "updatedAt": "2026-12-13T01:20:32.243Z",
+  "revision": 22,
+  "updatedAt": "2026-12-13T01:21:48.915Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -21,7 +21,7 @@
       "r2": 7,
       "r3": 8,
       "r4": 6,
-      "r5": null,
+      "r5": 5,
       "r6": null,
       "bonus": 0
     },
@@ -49,12 +49,12 @@
     },
     {
       "name": "Knowledge Is Power Cleans (KIPC)",
-      "joker": "",
+      "joker": "R5",
       "r1": 6,
       "r2": 6,
       "r3": 5,
       "r4": 6,
-      "r5": null,
+      "r5": 7,
       "r6": null,
       "bonus": 0
     },
