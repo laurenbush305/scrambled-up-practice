@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 19,
-  "updatedAt": "2026-12-13T01:19:26.087Z",
+  "revision": 20,
+  "updatedAt": "2026-12-13T01:20:00.512Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -32,7 +32,7 @@
       "r2": 7,
       "r3": 8,
       "r4": 4,
-      "r5": null,
+      "r5": 6,
       "r6": null,
       "bonus": 0
     },
