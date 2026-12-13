@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 5,
-  "updatedAt": "2026-12-13T00:26:37.756Z",
+  "revision": 6,
+  "updatedAt": "2026-12-13T00:27:20.679Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -62,6 +62,39 @@
       "name": "Blisters Without Borders",
       "joker": "",
       "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Santa's Babies",
+      "joker": "R1",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Team Leader",
+      "joker": "",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Los Mejores",
+      "joker": "",
+      "r1": 6,
       "r2": null,
       "r3": null,
       "r4": null,
