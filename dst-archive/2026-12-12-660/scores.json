@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 9,
-  "updatedAt": "2026-12-13T00:39:17.963Z",
+  "revision": 10,
+  "updatedAt": "2026-12-13T00:42:04.669Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -40,7 +40,7 @@
       "name": "Hyrox Imodium Sales Team",
       "joker": "R1",
       "r1": 8,
-      "r2": null,
+      "r2": 8,
       "r3": null,
       "r4": null,
       "r5": null,
