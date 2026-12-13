@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 8,
-  "updatedAt": "2026-12-13T00:37:05.331Z",
+  "revision": 9,
+  "updatedAt": "2026-12-13T00:39:17.963Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -29,7 +29,7 @@
       "name": "As Many Reindeer As Possible (AMRAP)",
       "joker": "R1",
       "r1": 7,
-      "r2": null,
+      "r2": 7,
       "r3": null,
       "r4": null,
       "r5": null,
@@ -51,7 +51,7 @@
       "name": "Knowledge Is Power Cleans (KIPC)",
       "joker": "",
       "r1": 6,
-      "r2": null,
+      "r2": 6,
       "r3": null,
       "r4": null,
       "r5": null,
@@ -62,7 +62,7 @@
       "name": "Blisters Without Borders",
       "joker": "",
       "r1": 4,
-      "r2": null,
+      "r2": 5,
       "r3": null,
       "r4": null,
       "r5": null,
@@ -93,9 +93,9 @@
     },
     {
       "name": "Los Mejores",
-      "joker": "",
+      "joker": "R2",
       "r1": 6,
-      "r2": null,
+      "r2": 6,
       "r3": null,
       "r4": null,
       "r5": null,
