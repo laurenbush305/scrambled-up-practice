@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 6,
-  "updatedAt": "2026-12-13T00:27:20.679Z",
+  "revision": 7,
+  "updatedAt": "2026-12-13T00:36:28.500Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -18,7 +18,7 @@
       "name": "Fear the Ranch Water",
       "joker": "",
       "r1": 7,
-      "r2": null,
+      "r2": 7,
       "r3": null,
       "r4": null,
       "r5": null,
