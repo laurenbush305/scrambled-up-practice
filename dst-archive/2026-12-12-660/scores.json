@@ -1,7 +1,7 @@
 {
   "serverId": "pub660-20261212-private",
-  "revision": 4,
-  "updatedAt": "2026-12-13T00:26:07.953Z",
+  "revision": 5,
+  "updatedAt": "2026-12-13T00:26:37.756Z",
   "teams": [
     {
       "name": "Dem Boiz",
@@ -29,6 +29,39 @@
       "name": "As Many Reindeer As Possible (AMRAP)",
       "joker": "R1",
       "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Hyrox Imodium Sales Team",
+      "joker": "R1",
+      "r1": 8,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Knowledge Is Power Cleans (KIPC)",
+      "joker": "",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "bonus": 0
+    },
+    {
+      "name": "Blisters Without Borders",
+      "joker": "",
+      "r1": 4,
       "r2": null,
       "r3": null,
       "r4": null,
