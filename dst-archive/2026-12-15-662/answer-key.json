@@ -4,9 +4,10 @@
   "serverId": "pub662-20261215",
   "sourcePath": "/Wild Heaven/Pub 662/Pub Quiz 662.docx",
   "internetQuestion": {
-    "answer": null,
+    "answer": "Fenway Park",
     "url": "https://www.dirtysouthtrivia.com/",
-    "status": "Unverified; source packet does not supply answer. Obtain official answer before scoring R1 Q1."
+    "status": "Verified December 15, 2026 on official Dirty South Trivia website; do not read the question aloud.",
+    "question": "What MLB stadium features the Green Monster left-field wall?"
   },
   "rounds": [
     {
@@ -27,7 +28,7 @@
         "The hot holiday trend in 2026 is what Christmas tradition, where you open a little door each day in December to reveal a surprise?"
       ],
       "answers": [
-        null,
+        "Fenway Park",
         "Mr. Beast",
         "Horses",
         "Bubble Wrap",
@@ -67,30 +68,30 @@
     },
     {
       "number": 3,
-      "title": "Terrible Directions",
+      "title": "Mascot Behavior",
       "pointsPerCorrect": 2,
       "maxPoints": 16,
       "jokerAllowed": true,
-      "intro": "2 Points Per Correct Answer ~ Joker Is IN PLAY.\nI’ll give you driving directions from someone who insists they know a shortcut. You tell me which city we’ve ended up in.",
+      "intro": "2 Points Per Correct Answer ~ Joker Is IN PLAY.\nEvery question involves a mascot. Sports teams, cereal characters, fast-food icons, advertising mascots, and fictional characters",
       "questions": [
-        "Head north from Chicago to the part of Wisconsin best described as Lake Michigan’s taint. If you can see Lambeau Field, you’re there.",
-        "Drive south from L.A.—if you reach Mexico, you’ve missed the exit. Turn around and find the city where you can spend the afternoon at the zoo or Comic-Con.",
-        "Leave Philadelphia heading east. Cross the Ben Franklin Bridge and follow the signs for the shore. When you get to the Boardwalk, take a left at Park Place. Do not pass go.",
-        "Leave Seattle heading south on I-5. Pass Tacoma, pass Olympia, cross the Columbia River, and meet me at Powell’s.",
-        "Leave Memphis heading east on I-40. When you see a sign for Broadway, take it. If there’s a woman in a cowboy hat celebrating her divorce on a pedal tavern, park wherever you can afford it.",
-        "Leave Jackson, Mississippi, on I-20 west—Ulysses S. Grant wanted to get into this city so badly he waited 47 days.",
-        "Drive southeast from Raleigh until you hit I-95, then head south. Look for a city full of leafy squares and men dressed as bananas.",
-        "Leave Toronto heading south, cross into the States, and follow the smell of hot sauce. If your poncho is soaked and you can’t hear me over the waterfall, you stopped too soon."
+        "What giant red pitcher-shaped mascot crashes through walls shouting “Oh yeah!” while dispensing artificially flavored childhood?",
+        "What bald, muscular mascot has a single gold earring, pristine white eyebrows, and somehow more confidence than anyone doing dishes should have?",
+        "What top-hatted, monocled legume has been the Planters mascot since 1916?",
+        "What line of white English bulldogs serves as the University of Georgia’s live mascot, wears a custom jersey, and has its own cemetery near Sanford Stadium?",
+        "What Froot Loops mascot relies on his oversized beak to “follow his nose” toward cereal?",
+        "A little antennaed alien named Snoo is the mascot of what popular website?",
+        "What animated paperclip assistant offered unsolicited Office help to millions of Microsoft users in the 1990s?",
+        "What Carolina Panthers mascot is a blue panther whose name sounds like he should be guarding a medieval castle rather than dancing near an end zone?"
       ],
       "answers": [
-        "Green Bay, Wisconsin",
-        "San Diego, California",
-        "Atlantic City, New Jersey",
-        "Portland, Oregon",
-        "Nashville, Tennessee",
-        "Vicksburg, Mississippi",
-        "Savannah, Georgia",
-        "Buffalo, New York"
+        "The Kool-Aid Man",
+        "Mr. Clean",
+        "Mr. Peanut",
+        "Uga",
+        "Toucan Sam",
+        "Reddit",
+        "Clippy",
+        "Sir Purr"
       ]
     },
     {
@@ -210,5 +211,6 @@
       "trackCount": 10
     }
   ],
-  "venue": "Wild Heaven Avondale"
+  "venue": "Wild Heaven Avondale",
+  "sourceRevision": "Dropbox modified 2026-12-15T21:57:54Z"
 }
