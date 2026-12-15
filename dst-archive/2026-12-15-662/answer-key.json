@@ -4,10 +4,10 @@
   "serverId": "pub662-20261215",
   "sourcePath": "/Wild Heaven/Pub 662/Pub Quiz 662.docx",
   "internetQuestion": {
-    "answer": "Fenway Park",
+    "answer": "Nine Inch Nails",
     "url": "https://www.dirtysouthtrivia.com/",
-    "status": "Verified December 15, 2026 on official Dirty South Trivia website; do not read the question aloud.",
-    "question": "What MLB stadium features the Green Monster left-field wall?"
+    "status": "Fresh official website fetch December 15, 2026; accept NIN; do not read question aloud.",
+    "question": "Johnny Cash’s haunting 2002 recording of “Hurt” was a cover of a song originally released in 1994 by what industrial rock act?"
   },
   "rounds": [
     {
@@ -28,7 +28,7 @@
         "The hot holiday trend in 2026 is what Christmas tradition, where you open a little door each day in December to reveal a surprise?"
       ],
       "answers": [
-        "Fenway Park",
+        "Nine Inch Nails",
         "Mr. Beast",
         "Horses",
         "Bubble Wrap",
