@@ -1,7 +1,7 @@
 {
   "serverId": "pub662-20261215",
-  "revision": 5,
-  "updatedAt": "2026-12-16T00:52:02.997Z",
+  "revision": 6,
+  "updatedAt": "2026-12-16T00:53:12.816Z",
   "teams": [
     {
       "name": "Enzo & Karma",
@@ -19,7 +19,7 @@
       "r1": 4,
       "r2": 5,
       "r3": 16,
-      "r4": null,
+      "r4": 5,
       "r5": null,
       "r6": null
     },
