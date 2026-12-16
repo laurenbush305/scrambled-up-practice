@@ -1,7 +1,7 @@
 {
   "serverId": "pub662-20261215",
-  "revision": 6,
-  "updatedAt": "2026-12-16T00:53:12.816Z",
+  "revision": 7,
+  "updatedAt": "2026-12-16T01:04:29.462Z",
   "teams": [
     {
       "name": "Enzo & Karma",
@@ -10,17 +10,17 @@
       "r2": 6,
       "r3": 12,
       "r4": 5,
-      "r5": null,
+      "r5": 7,
       "r6": null
     },
     {
       "name": "The Sweepers",
-      "joker": "",
+      "joker": "R5",
       "r1": 4,
       "r2": 5,
       "r3": 16,
       "r4": 5,
-      "r5": null,
+      "r5": 7,
       "r6": null
     },
     {
@@ -30,7 +30,7 @@
       "r2": 3,
       "r3": 12,
       "r4": 7,
-      "r5": null,
+      "r5": 7,
       "r6": null
     }
   ]
