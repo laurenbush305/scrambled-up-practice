@@ -1,14 +1,14 @@
 {
   "serverId": "pub662-20261215",
-  "revision": 3,
-  "updatedAt": "2026-12-16T00:25:23.688Z",
+  "revision": 4,
+  "updatedAt": "2026-12-16T00:36:57.314Z",
   "teams": [
     {
       "name": "Enzo & Karma",
       "joker": "R1",
       "r1": 7,
       "r2": 6,
-      "r3": null,
+      "r3": 12,
       "r4": null,
       "r5": null,
       "r6": null
@@ -18,7 +18,7 @@
       "joker": "",
       "r1": 4,
       "r2": 5,
-      "r3": null,
+      "r3": 16,
       "r4": null,
       "r5": null,
       "r6": null
@@ -28,7 +28,7 @@
       "joker": "",
       "r1": 7,
       "r2": 3,
-      "r3": null,
+      "r3": 12,
       "r4": null,
       "r5": null,
       "r6": null
