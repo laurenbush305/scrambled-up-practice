@@ -1,7 +1,7 @@
 {
   "serverId": "pub662-20261216-close-company",
-  "revision": 4,
-  "updatedAt": "2026-12-17T00:53:55.012Z",
+  "revision": 5,
+  "updatedAt": "2026-12-17T01:03:39.868Z",
   "teams": [
     {
       "name": "Polyjamorous",
@@ -9,17 +9,17 @@
       "r1": 5,
       "r2": 5,
       "r3": 12,
-      "r4": null,
+      "r4": 7,
       "r5": null,
       "r6": null
     },
     {
       "name": "The Naked Blundstones",
-      "joker": "",
+      "joker": "R4",
       "r1": 6,
       "r2": 3,
       "r3": 14,
-      "r4": null,
+      "r4": 8,
       "r5": null,
       "r6": null
     },
