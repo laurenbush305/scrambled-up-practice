@@ -1,37 +1,6 @@
 {
-  "serverId": "pub662-20261215",
-  "revision": 8,
-  "updatedAt": "2026-12-16T01:16:38.112Z",
-  "teams": [
-    {
-      "name": "Enzo & Karma",
-      "joker": "R1",
-      "r1": 7,
-      "r2": 6,
-      "r3": 12,
-      "r4": 5,
-      "r5": 7,
-      "r6": 16
-    },
-    {
-      "name": "The Sweepers",
-      "joker": "R5",
-      "r1": 4,
-      "r2": 5,
-      "r3": 16,
-      "r4": 5,
-      "r5": 7,
-      "r6": 14
-    },
-    {
-      "name": "She's From Epiphany",
-      "joker": "R4",
-      "r1": 7,
-      "r2": 3,
-      "r3": 12,
-      "r4": 7,
-      "r5": 7,
-      "r6": 16
-    }
-  ]
+  "serverId": "pub662-20261216-close-company",
+  "revision": 1,
+  "updatedAt": "2026-12-17T00:19:10.754Z",
+  "teams": []
 }
