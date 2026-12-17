@@ -171,7 +171,7 @@ Once you get enough volunteers:  Who wants to be a captain?  Only the captain ca
 try{
 const tbody=document.getElementById("scoreRows"), status=document.getElementById("scoreStatus");
 let local=[],rev=0;
-const initialScores={"serverId":"pub662-20261216-close-company","revision":1,"updatedAt":"2026-12-17T00:19:10.754Z","teams":[]};
+const initialScores={"serverId":"pub662-20261216-close-company","revision":10,"updatedAt":"2026-12-17T01:35:40.864Z","teams":[{"name":"Polyjamorous","joker":"R1","r1":5,"r2":5,"r3":12,"r4":8,"r5":8,"r6":16},{"name":"The Naked Blundstones","joker":"R4","r1":6,"r2":3,"r3":14,"r4":8,"r5":6,"r6":8},{"name":"Ladies Who Brunch","joker":"R3","r1":6,"r2":3,"r3":14,"r4":8,"r5":8,"r6":16}]};
 try{local=JSON.parse(localStorage.getItem("pub662-20261216-close-company-scoreboard-v3")||"[]");if(!Array.isArray(local))local=[];}catch(_){local=[];}
 try{rev=Number(localStorage.getItem("pub662-20261216-close-company-scoreboard-revision")||0);if(!Number.isFinite(rev))rev=0;}catch(_){}
 if(rev<initialScores.revision||!local.length){local=initialScores.teams;rev=initialScores.revision;}
