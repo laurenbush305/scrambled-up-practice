@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Dirty South Trivia · Pub 662 · Dec 15</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Dirty South Trivia · Pub 662 · Dec 16</title>
 <style>
 :root{color-scheme:dark;--bg:#0c0d1b;--panel:#181a2d;--border:#414560;--text:#f9f9fd;--muted:#c1c3d9;--green:#b9fc6f;--pink:#f955ae;--yellow:#ffdf77}
 *{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
@@ -70,7 +70,7 @@ main{max-width:1060px;padding:14px 14px 92px}
 </style></head><body>
 <input class="visually-hidden" type="radio" name="tab" id="tabHost" checked><input class="visually-hidden" type="radio" name="tab" id="tabScore" ><input class="visually-hidden" type="radio" name="tab" id="tabTie" ><input class="visually-hidden" type="radio" name="tab" id="tabExtras" >
 <input class="visually-hidden" type="radio" name="step" id="stage0" checked><input class="visually-hidden" type="radio" name="step" id="stage1" ><input class="visually-hidden" type="radio" name="step" id="stage2" ><input class="visually-hidden" type="radio" name="step" id="stage3" ><input class="visually-hidden" type="radio" name="step" id="stage4" ><input class="visually-hidden" type="radio" name="step" id="stage5" ><input class="visually-hidden" type="radio" name="step" id="stage6" ><input class="visually-hidden" type="radio" name="step" id="stage7" ><input class="visually-hidden" type="radio" name="step" id="stage8" >
-<header><div class="top shell"><div class="brand">🎤 Dirty South Trivia <em>· Pub 662 · Wild Heaven Avondale · Dec 15</em></div><nav class="tabs"><a class="scorechat-top" href="./scorekeeper.html" target="_blank" rel="noopener">💬 START SCORE CHAT</a><label for="tabHost" class="tab">HOST</label><label for="tabScore" class="tab">SCOREBOARD</label><label for="tabTie" class="tab">TIEBREAKER</label><label for="tabExtras" class="tab">OPTIONAL GAMES</label></nav></div></header>
+<header><div class="top shell"><div class="brand">🎤 Dirty South Trivia <em>· Pub 662 · Close Company · Dec 16</em></div><nav class="tabs"><a class="scorechat-top" href="./scorekeeper.html" target="_blank" rel="noopener">💬 START SCORE CHAT</a><label for="tabHost" class="tab">HOST</label><label for="tabScore" class="tab">SCOREBOARD</label><label for="tabTie" class="tab">TIEBREAKER</label><label for="tabExtras" class="tab">OPTIONAL GAMES</label></nav></div></header>
 <main>
 <section id="viewHost" class="view">
 <div class="hosttools"><a class="control scorechat-host" href="./scorekeeper.html" target="_blank" rel="noopener">💬 START SCORE CHAT</a><label for="stage0" class="control secondary">↺ START OVER</label><details class="jump"><summary>JUMP TO ▾</summary><div class="jumpmenu"><label for="stage0">1. Welcome</label><label for="stage1">2. How tonight works</label><label for="stage2">3. Random</label><label for="stage3">4. Boomer Dad Trivia</label><label for="stage4">5. Mascot Behavior</label><label for="stage5">6. Video Round – Who Let the Brands Out?</label><label for="stage6">7. Take a Number</label><label for="stage7">8. Totally Tubular</label><label for="stage8">9. Winners + goodnight</label></div></details></div>
@@ -171,11 +171,11 @@ Once you get enough volunteers:  Who wants to be a captain?  Only the captain ca
 try{
 const tbody=document.getElementById("scoreRows"), status=document.getElementById("scoreStatus");
 let local=[],rev=0;
-const initialScores={"serverId":"pub662-20261215","revision":1,"updatedAt":"2026-12-15T20:11:13.953Z","teams":[]};
-try{local=JSON.parse(localStorage.getItem("pub662-20261215-scoreboard-v3")||"[]");if(!Array.isArray(local))local=[];}catch(_){local=[];}
-try{rev=Number(localStorage.getItem("pub662-20261215-scoreboard-revision")||0);if(!Number.isFinite(rev))rev=0;}catch(_){}
+const initialScores={"serverId":"pub662-20261216-close-company","revision":1,"updatedAt":"2026-12-17T00:19:10.754Z","teams":[]};
+try{local=JSON.parse(localStorage.getItem("pub662-20261216-close-company-scoreboard-v3")||"[]");if(!Array.isArray(local))local=[];}catch(_){local=[];}
+try{rev=Number(localStorage.getItem("pub662-20261216-close-company-scoreboard-revision")||0);if(!Number.isFinite(rev))rev=0;}catch(_){}
 if(rev<initialScores.revision||!local.length){local=initialScores.teams;rev=initialScores.revision;}
-const save=()=>{try{localStorage.setItem("pub662-20261215-scoreboard-v3",JSON.stringify(local));localStorage.setItem("pub662-20261215-scoreboard-revision",String(rev));}catch(_){}};
+const save=()=>{try{localStorage.setItem("pub662-20261216-close-company-scoreboard-v3",JSON.stringify(local));localStorage.setItem("pub662-20261216-close-company-scoreboard-revision",String(rev));}catch(_){}};
 const max=[8,8,16,8,8,16], elig=["R1","R2","R3","R4","R5"];
 const total=t=>{let n=0;for(let i=1;i<=6;i++)n+=Number(t["r"+i]||0);if(elig.includes(t.joker))n+=Number(t[t.joker.toLowerCase()]||0);return n};
 const esc=x=>String(x??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
@@ -201,12 +201,12 @@ tbody.querySelectorAll("[data-delete]").forEach(el=>el.onclick=()=>{local.splice
 }
 document.getElementById("addTeam").onclick=()=>{local.push({name:"New Team",joker:""});save();render();};
 async function loadScores(){
-const rawPath=location.pathname.includes("/trivia/current/")?"current":"2026-12-15-662";
+const rawPath=location.pathname.includes("/trivia/current/")?"current":"2026-12-16-662-close-company";
 const urls=["./scores.json?t="+Date.now(),"https://raw.githubusercontent.com/laurenbush305/scrambled-up-practice/main/trivia/"+rawPath+"/scores.json?t="+Date.now()];
 let received=false;
 await Promise.allSettled(urls.map(async url=>{
 const r=await fetch(url,{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);
-const d=await r.json();if(d.serverId!=="pub662-20261215"||!Array.isArray(d.teams)||!Number.isFinite(Number(d.revision)))throw Error("Wrong edition");
+const d=await r.json();if(d.serverId!=="pub662-20261216-close-company"||!Array.isArray(d.teams)||!Number.isFinite(Number(d.revision)))throw Error("Wrong edition");
 received=true;
 if(Number(d.revision)>rev){local=d.teams;rev=Number(d.revision);save();render();}
 status.textContent="Live revision "+rev+" · "+local.length+" teams";
