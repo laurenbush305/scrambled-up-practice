@@ -1,7 +1,7 @@
 {
   "serverId": "pub662-20261216-close-company",
-  "revision": 8,
-  "updatedAt": "2026-12-17T01:21:10.666Z",
+  "revision": 9,
+  "updatedAt": "2026-12-17T01:22:37.958Z",
   "teams": [
     {
       "name": "Polyjamorous",
@@ -30,7 +30,7 @@
       "r2": 3,
       "r3": 14,
       "r4": 8,
-      "r5": null,
+      "r5": 8,
       "r6": null
     }
   ]
