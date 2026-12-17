@@ -1,7 +1,7 @@
 {
   "serverId": "pub662-20261216-close-company",
-  "revision": 9,
-  "updatedAt": "2026-12-17T01:22:37.958Z",
+  "revision": 10,
+  "updatedAt": "2026-12-17T01:35:40.864Z",
   "teams": [
     {
       "name": "Polyjamorous",
@@ -11,7 +11,7 @@
       "r3": 12,
       "r4": 8,
       "r5": 8,
-      "r6": null
+      "r6": 16
     },
     {
       "name": "The Naked Blundstones",
@@ -21,7 +21,7 @@
       "r3": 14,
       "r4": 8,
       "r5": 6,
-      "r6": null
+      "r6": 8
     },
     {
       "name": "Ladies Who Brunch",
@@ -31,7 +31,7 @@
       "r3": 14,
       "r4": 8,
       "r5": 8,
-      "r6": null
+      "r6": 16
     }
   ]
 }
