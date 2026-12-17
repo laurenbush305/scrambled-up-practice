@@ -1,0 +1,217 @@
+{
+  "edition": "2026-12-16",
+  "quizNumber": 662,
+  "serverId": "pub662-20261216-close-company",
+  "sourcePath": "/Wild Heaven/Pub 662/Pub Quiz 662.docx",
+  "internetQuestion": {
+    "answer": "Nine Inch Nails",
+    "url": "https://www.dirtysouthtrivia.com/",
+    "status": "Fresh official website fetch December 15, 2026; accept NIN; do not read question aloud.",
+    "question": "Johnny Cash’s haunting 2002 recording of “Hurt” was a cover of a song originally released in 1994 by what industrial rock act?"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "title": "Random",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "intro": "1 Point Per Correct Answer ~ Joker Is IN PLAY.",
+      "questions": [
+        "Internet-Only Question:  The Internet question and answer can be found at DirtySouthTrivia.com (Don’t read the actual question. Let them look it up)",
+        "What YouTube celebrity has kept an average of 4.7 people a day “in captivity” since 2022?",
+        "Believe it or not, hippophobia isn’t a fear of hippopotamuses but of what hooved animal?",
+        "What packaging material was originally pitched as textured wallpaper before someone realized it was much better for protecting fragile stuff?",
+        "What U.S. state is sixth alphabetically?",
+        "Who is the tallest Teletubby?\nA) Dipsy\nB) Laa-Laa\nC) Tinky Winky",
+        "What restaurant-rating guide began as a free booklet from a tire company, created to encourage people to drive more and wear out their tires?",
+        "The hot holiday trend in 2026 is what Christmas tradition, where you open a little door each day in December to reveal a surprise?"
+      ],
+      "answers": [
+        "Nine Inch Nails",
+        "Mr. Beast",
+        "Horses",
+        "Bubble Wrap",
+        "Colorado",
+        "C) Tinky Winky",
+        "The Michelin Guide",
+        "Advent Calendar"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Boomer Dad Trivia",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "intro": "1 Point Per Correct Answer ~ Joker Is IN PLAY.\nTonight’s round is about things your dad knows. If he’s here, please remind him that saying “Oh, for Christ’s sake” while another team is thinking counts as shouting out the answer.",
+      "questions": [
+        "What Tennessee-based Fortune 500 company is the largest retail ranch and farm store operator in the U.S.?",
+        "If last year’s champion helps you into a green wool-blend jacket on a Sunday afternoon in Georgia, what sporting event did you just win?",
+        "What late author of military thrillers kept a Sherman tank on his Maryland estate, a Christmas gift from his first wife?",
+        "What blues legend, known for “The Thrill Is Gone,” called his guitar Lucille?",
+        "In 1952, a metalworker named George Stephen cut a buoy in half because he thought he could cook a better steak in it. What brand of kettle grill came out of that experiment?",
+        "What brand of power tools features a yellow-and-black color scheme and is a familiar sight on construction sites and home workshops?",
+        "What do the letters “WD” in WD-40 stand for?\nA. Water Displacement\nB. Workshop Degreaser\nC. Weather Defense",
+        "What American motorcycle company uses an orange-and-black logo and has its headquarters in Milwaukee?"
+      ],
+      "answers": [
+        "Tractor Supply Company",
+        "The Masters",
+        "Tom Clancy",
+        "B.B. King",
+        "Weber",
+        "DeWalt",
+        "A. Water Displacement",
+        "Harley-Davidson"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Mascot Behavior",
+      "pointsPerCorrect": 2,
+      "maxPoints": 16,
+      "jokerAllowed": true,
+      "intro": "2 Points Per Correct Answer ~ Joker Is IN PLAY.\nEvery question involves a mascot. Sports teams, cereal characters, fast-food icons, advertising mascots, and fictional characters",
+      "questions": [
+        "What giant red pitcher-shaped mascot crashes through walls shouting “Oh yeah!” while dispensing artificially flavored childhood?",
+        "What bald, muscular mascot has a single gold earring, pristine white eyebrows, and somehow more confidence than anyone doing dishes should have?",
+        "What top-hatted, monocled legume has been the Planters mascot since 1916?",
+        "What line of white English bulldogs serves as the University of Georgia’s live mascot, wears a custom jersey, and has its own cemetery near Sanford Stadium?",
+        "What Froot Loops mascot relies on his oversized beak to “follow his nose” toward cereal?",
+        "A little antennaed alien named Snoo is the mascot of what popular website?",
+        "What animated paperclip assistant offered unsolicited Office help to millions of Microsoft users in the 1990s?",
+        "What Carolina Panthers mascot is a blue panther whose name sounds like he should be guarding a medieval castle rather than dancing near an end zone?"
+      ],
+      "answers": [
+        "The Kool-Aid Man",
+        "Mr. Clean",
+        "Mr. Peanut",
+        "Uga",
+        "Toucan Sam",
+        "Reddit",
+        "Clippy",
+        "Sir Purr"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Video Round – Who Let the Brands Out?",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "intro": "1 Point Per Correct Answer ~ Joker Is IN PLAY.\n\nThis is a video montage round that can be viewed on your smart phone.  Please go to the YouTube, and type in “Dirty South Trivia Brands Out”. \nThere is no sound on the video, and you can watch, pause, rewind, fast forward, and re-watch to your heart’s content. \nPlay the Who Let the Brands Out? Eight familiar consumer products have been given a canine makeover. We’ve removed their brand names and logos and added some very good boys and girls to their packaging. Identify the original brands, in order.",
+      "questions": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "answers": [
+        "Tide (laundry detergent)",
+        "Simply Orange (orange juice)",
+        "Toblerone (chocolate)",
+        "Morton (salt)",
+        "Liquid Death (water)",
+        "Kikkoman (soy sauce)",
+        "Philadelphia (cream cheese)",
+        "Oatly (oat milk)"
+      ],
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Brands+Out",
+      "videoDirectUrlVerified": false
+    },
+    {
+      "number": 5,
+      "title": "Take a Number",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "intro": "1 Point Per Correct Answer ~ Joker Is IN PLAY.\nAll the answers contain numbers.",
+      "questions": [
+        "Which rapper broke through with the hit singles \"In da Club\" and \"21 Questions\" before launching his own entertainment and business empire?",
+        "Located at the end of a famous London street, what black front door marks the official residence of the British prime minister?",
+        "Which Dolly Parton hit became the title song for a 1980 comedy starring Jane Fonda and Lily Tomlin as office workers plotting against their sexist boss?",
+        "What Fox television thriller stars Kiefer Sutherland as counterterrorism agent Jack Bauer, with each season unfolding in real time over the course of a single day?",
+        "What amusement-park company got its name from the different nations that governed Texas throughout its history?",
+        "Which Judd Apatow comedy stars Steve Carell as an electronics-store employee whose friends make it their mission to improve his nonexistent love life?",
+        "Inspired by Shakespeare's The Taming of the Shrew, which 1999 teen comedy stars Heath Ledger as a rebellious high-school student who falls for Julia Stiles?",
+        "Which 1970s television series stars Lee Majors as Steve Austin, a former astronaut rebuilt with advanced bionic technology after a devastating test-flight accident?"
+      ],
+      "answers": [
+        "50 Cent",
+        "10 Downing Street",
+        "9 to 5",
+        "24",
+        "Six Flags",
+        "The 40-Year-Old Virgin",
+        "10 Things I Hate About You",
+        "The Six-Million-Dollar Man"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Totally Tubular",
+      "pointsPerCorrect": 2,
+      "maxPoints": 16,
+      "jokerAllowed": false,
+      "intro": "2 Points Per Correct Answer ~ Joker Is NOT in play.\nEight questions about tubes, things shaped like tubes, and things we used to call tubes.",
+      "questions": [
+        "What two-word slang phrase do boomer dads sometimes use for televisions? Often said after “Let’s see what’s on the ________.”",
+        "If you ride the Tube from Paddington to Hammersmith, what city are you in?",
+        "Before flat screens took over, what three-letter term described a television or monitor using a cathode-ray tube?",
+        "At an Italian bakery, what dessert do you order if you want a crisp tube of fried pastry filled with sweetened ricotta?",
+        "Named for its chief engineer, what underwater vehicle tunnel connects Lower Manhattan with Jersey City, New Jersey?",
+        "Comedian Mitch Hedberg joked that this snack brand originally intended to make tennis balls, but when a truckload of potatoes showed up instead, they decided to become a potato chip company.",
+        "What three-letter plastic is commonly used for white plumbing pipes and sprinkler systems?",
+        "Between the smallest arteries and the smallest veins, blood passes through a network of microscopic tubes called what?"
+      ],
+      "answers": [
+        "Boob Tube",
+        "London",
+        "CRT",
+        "Cannoli (or cannolo)",
+        "Holland Tunnel",
+        "Pringles",
+        "PVC",
+        "Capillaries"
+      ]
+    }
+  ],
+  "joker": {
+    "allowedRounds": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "notAllowed": [
+      "R6"
+    ],
+    "maxPerfectTotal": 80
+  },
+  "tiebreaker": {
+    "question": "Across 54 MrBeast videos, how many total days have contestants spent in captivity since 2022?",
+    "answer": 8450,
+    "closestWins": true,
+    "priceIsRightRules": false
+  },
+  "optionalMiniGames": [
+    {
+      "title": "Hallmark After Dark",
+      "scored": false
+    },
+    {
+      "title": "Bands similar to Beck",
+      "scored": false,
+      "trackCount": 10
+    }
+  ],
+  "venue": "Close Company",
+  "sourceRevision": "Dropbox modified 2026-12-15T21:57:54Z",
+  "sourceEdition": "2026-12-15"
+}
