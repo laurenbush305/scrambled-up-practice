@@ -1,14 +1,14 @@
 {
   "serverId": "pub662-20261216-close-company",
-  "revision": 3,
-  "updatedAt": "2026-12-17T00:43:30.508Z",
+  "revision": 4,
+  "updatedAt": "2026-12-17T00:53:55.012Z",
   "teams": [
     {
       "name": "Polyjamorous",
       "joker": "R1",
       "r1": 5,
       "r2": 5,
-      "r3": null,
+      "r3": 12,
       "r4": null,
       "r5": null,
       "r6": null
@@ -18,17 +18,17 @@
       "joker": "",
       "r1": 6,
       "r2": 3,
-      "r3": null,
+      "r3": 14,
       "r4": null,
       "r5": null,
       "r6": null
     },
     {
       "name": "Ladies Who Brunch",
-      "joker": "",
+      "joker": "R3",
       "r1": 6,
       "r2": 3,
-      "r3": null,
+      "r3": 14,
       "r4": null,
       "r5": null,
       "r6": null
