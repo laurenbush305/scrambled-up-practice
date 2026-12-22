@@ -1,0 +1,195 @@
+{
+  "edition": "2026-12-22",
+  "quizNumber": 663,
+  "serverId": "pub663-20261222",
+  "venue": "Wild Heaven Avondale",
+  "sourcePath": "/Wild Heaven/Pub 663 - Holiday Trivia/Pub Quiz 663.docx",
+  "internetQuestion": {
+    "question": "What surface is traditionally used at Wimbledon, making it the only Grand Slam tennis tournament still played on that material?",
+    "answer": "Grass",
+    "verifiedOn": "2026-12-21",
+    "source": "Official DST email newsletter"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "title": "Random",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
+        "Which sport made its debut at the modern Olympics first — archery or shooting?",
+        "Of these common scrapyard metals, which will typically bring the highest price per pound?\nA. Aluminum\nB. Brass\nC. Copper\nD. Stainless steel",
+        "Literally meaning “outside the work,” what French term refers to a small dish served before the main course?",
+        "First there was “Barbenheimer.” Now there’s what fan-coined portmanteau for the opening of two recent blockbuster movies?",
+        "Thanks in part to the AI boom, rent in what western American city has jumped 22% over the past year after a COVID slump a few years ago?",
+        "The NBA Western Conference’s postseason MVP trophy is named after what Laker whose rivalry with Larry Bird helped revive the league in the 1980s? ",
+        "What South American country technically has two capitals, with Sucre serving as the constitutional capital and La Paz housing the executive and legislative branches?"
+      ],
+      "answers": [
+        "Grass",
+        "Shooting (1896 in Athens, four years before archery debuted in Paris.)",
+        "C. Copper",
+        "Hors d’oeuvre",
+        "Dunesday (for the simultaneous release of Dune: Part Three and Avengers: Doomsday)",
+        "San Francisco (Austin’s has actually declined in the past year)",
+        "Magic Johnson",
+        "Bolivia"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Holiday Movie or Hallucination?",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "The Ghost of Christmas Greg — A woman is visited by the ghost of her college boyfriend, who is determined to find her a new man before Christmas morning.",
+        "A Christmas Caroler for Carol— A recently divorced woman named Carol gets cozy with a sexy dad who won’t stop singing at her door.",
+        "Santa Jaws — A teenager who wishes his family would leave him alone for Christmas gets his wish when a murderous shark begins picking them off one by one.",
+        "Hot Frosty — A young widow uses a magical scarf to bring a snowman to life in the form of a muscular, emotionally available man.",
+        "A Recipe for Seduction — A wealthy woman's plans to marry off her daughter are complicated by the arrival of a sexy young Colonel Sanders.",
+        "A Very N’Sync Christmas — When a snowstorm grounds their private jet on Christmas Eve, N’Sync must help a children's choir win a singing competition.",
+        "The Merry Gentlemen — A former Broadway dancer attempts to save her parents' struggling nightclub by recruiting the local hunks for a Christmas-themed male strip show.",
+        "O Holy Fright — A group of teenagers who steal the baby Jesus from a small-town Nativity scene are hunted down by three mysterious men bearing gifts."
+      ],
+      "answers": [
+        "FAKE",
+        "FAKE",
+        "REAL –(Syfy, 2018).",
+        "REAL (Netflix, 2024)",
+        "REAL — Lifetime, 2020 (Colonel Sanders is played by Mario Lopez.)",
+        "FAKE",
+        "REAL Netflix, 2024.",
+        "FAKE"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Santa's Sleigh Miles",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "scoringType": "chooseAny",
+      "requiredAnswers": 8,
+      "acceptedAnswerCount": 10,
+      "answers": [
+        "China",
+        "India",
+        "United States",
+        "Russia",
+        "Brazil",
+        "Indonesia",
+        "Canada",
+        "Democratic Republic of the Congo",
+        "Mexico",
+        "Nigeria"
+      ],
+      "prompt": "Imagine that everyone in the world celebrates Christmas, everyone made the nice list, and Santa has to personally deliver a present to every single person on Earth.\nBased on each country's total geographical area and population, we've calculated which countries would theoretically take Santa the longest to cover on Christmas Eve. So the formula is: Total delivery distance = Population × Average distance between people",
+      "scoringNote": "Packet lists top ten but does not state number of guesses; normal eight-answer slip assumed. Count unique countries in any order; accept USA/US, DRC/DR Congo. Australia and Pakistan just missed the cut. Host may confirm 10 guesses if desired."
+    },
+    {
+      "number": 4,
+      "title": "Christmas Lost & Found",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Lost+and+Found",
+      "videoDirectUrlVerified": false,
+      "answers": [
+        "A Charlie Brown Christmas",
+        "National Lampoon’s Christmas Vacation",
+        "Elf",
+        "Home Alone",
+        "It’s a Wonderful Life",
+        "How the Grinch Stole Christmas!",
+        "A Christmas Story",
+        "The Santa Clause"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Guess Who?",
+      "scoringType": "guessWho",
+      "maxPoints": 10,
+      "jokerAllowed": false,
+      "clues": [
+        "10 pts - He was born in late 18th century England. As a boy, he spent Christmas alone at boarding school until his sister Fan arrived one year to take him home.",
+        "8 pts - As a young man he worked for Mr. Fezziwig and fell in love with a girl named Bella. However, his professional ambition grew too large and created a rift between them, ultimately leading to the end of their relationship, on Christmas.",
+        "6 pts - As an adult, he became a successful wealthy businessman and moneylender due to his tight-fisted practices and greed. His employees, like his clerk Bob Cratchit, are barely paid enough to get by.",
+        "4 pts - On the night of Christmas Eve he is visited by three spirits, representing Christmases past, present, and future. The spirits show him the pain he’s been through, the pain he’s causing others, and the dire consequences if he doesn’t alter the course of his life, ultimately leading to a dramatic change of heart and attitude. ",
+        "2 pts - A character in Charles Dickens’ A Christmas Carol, his last name has become a synonym for miser. On screen, he or a modernized version of him has been played by Michael Caine, Patrick Stewart, Bill Murray, and James Earl Jones."
+      ],
+      "pointsByClue": [
+        10,
+        8,
+        6,
+        4,
+        2
+      ],
+      "answers": [
+        "Ebenezer Scrooge"
+      ],
+      "sourceSpelling": "Ebeneezer Scrooge",
+      "scoringNote": "One guess per team, award clue value if correct, otherwise zero. No Joker."
+    },
+    {
+      "number": 6,
+      "title": "The Naughty List",
+      "pointsPerCorrect": 2,
+      "maxPoints": 16,
+      "jokerAllowed": false,
+      "questions": [
+        "What is the opening lyric of the 1945 holiday classic made famous by Nat King Cole that is often mistaken for its actual title, The Christmas Song?",
+        "It's a thick piece of wood that Europeans traditionally bring inside on Christmas Eve and try to keep going all night.",
+        "What Christmas carol was originally published in Latin in 1751 as \"Adeste Fideles\"",
+        "What snack is Nicolas Cage referring to in the movie Con-Air when he reads this letter from his wife: “Those pink coconut things have made me quite popular. Met a guy just the other day, Baby-O. He sure does love 'em.”",
+        "In what traditional Xmas production would you find a fight with the Mouse King in Act I?",
+        "In Mary Shelley's Frankenstein, Captain Robert Walton risks the lives of his entire crew in his pursuit of what?",
+        "It’s what Eartha Kitt repeatedly asks Santa to do in the song Santa Baby.",
+        "It's something you put in your mouth every December that's thick, creamy, and frequently spiked."
+      ],
+      "answers": [
+        "Chestnuts Roasting On an Open Fire",
+        "Yule Log",
+        "O Come, All Ye Faithful",
+        "Sno-Balls",
+        "The Nutcracker",
+        "The North Pole",
+        "Hurry Down the Chimney Tonight",
+        "Eggnog"
+      ]
+    }
+  ],
+  "joker": {
+    "allowedRounds": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "notAllowed": [
+      "R5",
+      "R6"
+    ],
+    "maxPerfectTotal": 66
+  },
+  "tiebreaker": {
+    "question": "In 2023, an American man named Joel Strasser set a Guinness World Record by hanging how many candy canes from his beard?",
+    "answer": 187,
+    "closestWins": true,
+    "priceIsRightRules": false
+  },
+  "optionalMiniGames": [
+    {
+      "title": "Mini Game 1 – FILL IN THE BLANK: Santa has officially placed you on the Naughty List for ________.",
+      "scored": false
+    },
+    {
+      "title": "Mini Game 2 – Music",
+      "scored": false,
+      "trackCount": 10
+    }
+  ]
+}
