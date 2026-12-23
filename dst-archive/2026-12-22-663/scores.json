@@ -1,7 +1,7 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 13,
-  "updatedAt": "2026-12-23T01:02:42.550Z",
+  "revision": 14,
+  "updatedAt": "2026-12-23T01:16:33.751Z",
   "teams": [
     {
       "name": "Marley + Marley",
@@ -11,7 +11,7 @@
       "r3": 6,
       "r4": 8,
       "r5": 10,
-      "r6": null
+      "r6": 10
     },
     {
       "name": "Scotsman",
@@ -21,7 +21,7 @@
       "r3": 7,
       "r4": 7,
       "r5": 8,
-      "r6": null
+      "r6": 16
     },
     {
       "name": "Ovi-Hughes",
@@ -31,7 +31,7 @@
       "r3": 5,
       "r4": 8,
       "r5": 8,
-      "r6": null
+      "r6": 12
     },
     {
       "name": "Mistimed High Fives",
@@ -41,7 +41,7 @@
       "r3": 7,
       "r4": 8,
       "r5": 10,
-      "r6": null
+      "r6": 14
     },
     {
       "name": "Quizter Rogers Neighborhood",
@@ -51,7 +51,7 @@
       "r3": 8,
       "r4": 8,
       "r5": 10,
-      "r6": null
+      "r6": 16
     },
     {
       "name": "Die Hard Shell Taco Tuesday",
