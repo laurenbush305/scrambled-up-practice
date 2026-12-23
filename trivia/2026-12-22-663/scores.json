@@ -1,6 +1,67 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 1,
-  "updatedAt": "2026-12-22T21:55:38.196Z",
-  "teams": []
+  "revision": 2,
+  "updatedAt": "2026-12-23T00:17:24.333Z",
+  "teams": [
+    {
+      "name": "Marley + Marley",
+      "joker": "",
+      "r1": 5,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Scotsman",
+      "joker": "",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Ovi-Hughes",
+      "joker": "",
+      "r1": 4,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Mistimed High Fives",
+      "joker": "",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Quizter Rogers Neighborhood",
+      "joker": "",
+      "r1": 8,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    },
+    {
+      "name": "Die Hard Shell Taco Tuesday",
+      "joker": "",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null
+    }
+  ]
 }
