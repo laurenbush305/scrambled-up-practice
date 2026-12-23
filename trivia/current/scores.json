@@ -1,7 +1,7 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 15,
-  "updatedAt": "2026-12-23T01:18:17.138Z",
+  "revision": 16,
+  "updatedAt": "2026-12-23T01:24:04.069Z",
   "teams": [
     {
       "name": "Marley + Marley",
@@ -63,5 +63,23 @@
       "r5": 8,
       "r6": 12
     }
-  ]
+  ],
+  "tiebreaker": {
+    "answer": 187,
+    "entries": [
+      {
+        "team": "Scotsman",
+        "guess": 51,
+        "difference": 136,
+        "place": 2
+      },
+      {
+        "team": "Mistimed High Fives",
+        "guess": 400,
+        "difference": 213,
+        "place": 3
+      }
+    ],
+    "winner": "Scotsman"
+  }
 }
