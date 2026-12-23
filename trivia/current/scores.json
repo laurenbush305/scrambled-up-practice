@@ -1,7 +1,7 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 9,
-  "updatedAt": "2026-12-23T00:49:02.785Z",
+  "revision": 10,
+  "updatedAt": "2026-12-23T00:49:56.412Z",
   "teams": [
     {
       "name": "Marley + Marley",
@@ -9,7 +9,7 @@
       "r1": 5,
       "r2": 4,
       "r3": 6,
-      "r4": null,
+      "r4": 8,
       "r5": null,
       "r6": null
     },
@@ -25,11 +25,11 @@
     },
     {
       "name": "Ovi-Hughes",
-      "joker": "",
+      "joker": "R4",
       "r1": 4,
       "r2": 4,
       "r3": 5,
-      "r4": null,
+      "r4": 8,
       "r5": null,
       "r6": null
     },
