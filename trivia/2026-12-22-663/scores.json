@@ -1,7 +1,7 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 14,
-  "updatedAt": "2026-12-23T01:16:33.751Z",
+  "revision": 15,
+  "updatedAt": "2026-12-23T01:18:17.138Z",
   "teams": [
     {
       "name": "Marley + Marley",
@@ -61,7 +61,7 @@
       "r3": 6,
       "r4": 8,
       "r5": 8,
-      "r6": null
+      "r6": 12
     }
   ]
 }
