@@ -1,7 +1,7 @@
 {
   "serverId": "pub663-20261222",
-  "revision": 5,
-  "updatedAt": "2026-12-23T00:39:43.683Z",
+  "revision": 6,
+  "updatedAt": "2026-12-23T00:40:08.807Z",
   "teams": [
     {
       "name": "Marley + Marley",
@@ -55,10 +55,10 @@
     },
     {
       "name": "Die Hard Shell Taco Tuesday",
-      "joker": "",
+      "joker": "R3",
       "r1": 6,
       "r2": 4,
-      "r3": null,
+      "r3": 6,
       "r4": null,
       "r5": null,
       "r6": null
