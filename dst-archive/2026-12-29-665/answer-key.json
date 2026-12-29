@@ -1,0 +1,210 @@
+{
+  "edition": "2026-12-29",
+  "quizNumber": 665,
+  "serverId": "pub665-20261229",
+  "venue": "Wild Heaven Avondale",
+  "sourcePath": "/Wild Heaven/Pub 665/Pub Quiz 665.docx",
+  "internetQuestion": {
+    "question": "Which North Carolina city welcomes the new year by lowering a giant illuminated acorn?",
+    "answer": "Raleigh",
+    "verifiedOn": "2026-12-29",
+    "source": "Official DST email newsletter (Internet Only Question)"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "title": "Random",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
+        "In September 1988, Air Canada became the first North American airline to ban what on all of its flights?",
+        "In the original Super Mario Bros., what does Mario jump onto at the end of a typical outdoor level?",
+        "Panthera uncia is the scientific name for what elusive big cat sometimes nicknamed the “ghost of the mountains”?",
+        "The Pritzker Prize is awarded in what profession?",
+        "What big burger chain was founded by Jerry, Jim, Matt, Chad, and Ben Murrell?",
+        "David Webb is the real name of what book and movie character played by Matt Damon?",
+        "What color is the nose of Tony the Tiger, the mascot of Kellogg's Frosted Flakes?"
+      ],
+      "answers": [
+        "Raleigh",
+        "Smoking",
+        "Flagpole",
+        "Snow Leopard",
+        "Architecture",
+        "Five Guys",
+        "Jason Bourne",
+        "Blue"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "What the Hell Did We Just Say?",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "If you’re trying to improve your appearance, get eight hours of sleep or increase your fiber intake, what seven-letter suffix can you tack onto pretty much anything you're trying to optimize?",
+        "According to Gen Z slang, if you bring your significantly more attractive friend to the bar and they make you look like a bridge troll by comparison, what are they doing to you?\nA. Mewing\nB. Mogging\nC. Glazing",
+        "In a sign of the times, Cambridge Dictionary selected what five-letter Word of the Year that also fills in the blank in the chorus of a 2008 Killers hit, “Are we _____ or are we dancer?”",
+        "What two-word facility houses rows of servers that keep cloud services running—and keeps getting bigger as AI gets hungrier?",
+        "What’s the unflattering two-word nickname for camera-equipped smart eyewear like Meta's Ray-Bans, which can be used to secretly record strangers?\nA. Pervert Glasses\nB. Peeper Keepers\nC. Spy Eyes",
+        "What short pause in a sports match gives players time to drink fluids, and was added after it became routine at the 2026 World Cup?",
+        "What ten-letter term describes a soap opera filmed vertically for smartphones, with episodes often lasting just a minute or two?",
+        "If your nephew says you’re “not getting the meme,” what short slang label might he stick on you?"
+      ],
+      "answers": [
+        "Maxxing",
+        "B. Mogging",
+        "Human",
+        "Data Center",
+        "A. Pervert Glasses",
+        "Hydration break",
+        "Microdrama",
+        "Unc"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Find the Connection",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Despite its name, you probably don’t want to eat the small, sour fruit from this type of Malus tree—they are often red but not delicious.",
+        "What do you call a flattened portion of ground meat used in a hamburger?",
+        "What stage name did Moses Horwitz use as one of the Three Stooges?",
+        "Someone who is considered Flemish is from what region of Belgium?",
+        "What is the name of the ghostly truck driver who gives Pee-Wee a ride in Pee-wee's Big Adventure?",
+        "What wrestling hold applied from behind shares its name with a 2006 film in which Ryan Gosling plays a drug-addicted middle school teacher?",
+        "In what 2012 historical horror film does the 16th president of the United States moonlight as a slayer of the undead?",
+        "Find the Connection:"
+      ],
+      "answers": [
+        "Crabapple",
+        "Patty",
+        "Moe",
+        "Flanders",
+        "Large Marge",
+        "Half Nelson",
+        "Abraham Lincoln: Vampire Hunter",
+        "Simpsons characters (Edna Krabappel, Patty Bouvier, Moe Szyslak, Ned Flanders, Marge Simpson, Nelson Muntz, Abraham (Grandpa) Simpson)"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Some Bunny That I Used to Know",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Rabbit 1 — identify the character.",
+        "Rabbit 2 — identify the character.",
+        "Rabbit 3 — identify the character.",
+        "Rabbit 4 — identify the character.",
+        "Rabbit 5 — identify the character.",
+        "Rabbit 6 — identify the character.",
+        "Rabbit 7 — identify the character.",
+        "Rabbit 8 — identify the character."
+      ],
+      "answers": [
+        "Thumper — Bambi",
+        "Roger Rabbit — Who Framed Roger Rabbit",
+        "Trix Rabbit — Trix cereal",
+        "The Killer Rabbit of Caerbannog — (Accept Monty Python Rabbit)",
+        "The Velveteen Rabbit",
+        "Lola Bunny — Space Jam",
+        "Energizer Bunny",
+        "The White Rabbit — Alice in Wonderland"
+      ],
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Some+Bunny",
+      "videoDirectUrlVerified": false,
+      "scoringNote": "Accept recognizable rabbit names; accept Monty Python Rabbit for #4."
+    },
+    {
+      "number": 5,
+      "title": "Guess Who",
+      "scoringType": "guessWho",
+      "maxPoints": 10,
+      "jokerAllowed": false,
+      "clues": [
+        "Born in 1994, my father was a truck driver, my mother was a schoolteacher, and I sang in my Catholic church choir until I was 13, and I haven’t stopped singing since.",
+        "While studying audiovisual communications in college, I worked as a grocery bagger at a supermarket chain called Econo, which is everywhere on the island where I grew up.",
+        "In 2023, I defeated professional wrestler Damian Priest in a WWE street fight after bringing a shopping cart full of weapons into the arena.",
+        "My real name is Benito Antonio Martínez Ocasio, and I teamed up with Cardi B and J Balvin on the 2018 hit “I Like It.”",
+        "I'm the Puerto Rican reggaeton superstar who headlined the 2026 Super Bowl halftime show."
+      ],
+      "pointsByClue": [
+        10,
+        8,
+        6,
+        4,
+        2
+      ],
+      "answers": [
+        "Bad Bunny"
+      ],
+      "scoringNote": "One guess per team at the submitted clue value; wrong answer zero. No Joker."
+    },
+    {
+      "number": 6,
+      "title": "To the Letter",
+      "pointsPerCorrect": 2,
+      "maxPoints": 16,
+      "jokerAllowed": true,
+      "questions": [
+        "What letter is represented by three dots in Morse code?",
+        "In baseball scorekeeping, what letter denotes a strikeout?",
+        "Which letter indicates the largest common consumer-grade batteries?",
+        "In musical notation, what note comes after F?",
+        "What is the symbol for Tungsten on the table of elements?",
+        "On most computer keyboards, what letter is directly to the right of the letter V?",
+        "Which letter is used most often per the Oxford English dictionary, appearing in more than 11% of all words?",
+        "What is the only 8-point letter in Scrabble?"
+      ],
+      "answers": [
+        "S",
+        "K",
+        "D",
+        "G",
+        "W (Because it was Wolfram, originally)",
+        "B",
+        "E",
+        "X"
+      ]
+    }
+  ],
+  "joker": {
+    "allowedRounds": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R6"
+    ],
+    "notAllowed": [
+      "R5"
+    ],
+    "maxPerfectTotal": 74
+  },
+  "tiebreaker": {
+    "question": "In pounds, how much does the Times Square New Year's Eve ball weigh?",
+    "answer": 12350,
+    "unit": "pounds",
+    "closestWins": true,
+    "priceIsRightRules": false
+  },
+  "optionalMiniGames": [
+    {
+      "title": "New Year's Resolution in the form of a song title",
+      "scored": false
+    },
+    {
+      "title": "Party Starters",
+      "scored": false,
+      "trackCount": 10,
+      "audioFolder": "/Wild Heaven/Pub 665/Mini Game"
+    }
+  ]
+}
