@@ -1,14 +1,14 @@
 {
-  "edition": "2026-12-22",
-  "quizNumber": 663,
-  "serverId": "pub663-20261222",
+  "edition": "2026-12-29",
+  "quizNumber": 665,
+  "serverId": "pub665-20261229",
   "venue": "Wild Heaven Avondale",
-  "sourcePath": "/Wild Heaven/Pub 663 - Holiday Trivia/Pub Quiz 663.docx",
+  "sourcePath": "/Wild Heaven/Pub 665/Pub Quiz 665.docx",
   "internetQuestion": {
-    "question": "What surface is traditionally used at Wimbledon, making it the only Grand Slam tennis tournament still played on that material?",
-    "answer": "Grass",
-    "verifiedOn": "2026-12-21",
-    "source": "Official DST email newsletter"
+    "question": "Which North Carolina city welcomes the new year by lowering a giant illuminated acorn?",
+    "answer": "Raleigh",
+    "verifiedOn": "2026-12-29",
+    "source": "Official DST email newsletter (Internet Only Question)"
   },
   "rounds": [
     {
@@ -19,107 +19,121 @@
       "jokerAllowed": true,
       "questions": [
         "Question one is our internet-only question. Go to DirtySouthTrivia.com, find this week's internet question, and write your answer on your sheet. I'll let you look that one up yourselves!",
-        "Which sport made its debut at the modern Olympics first — archery or shooting?",
-        "Of these common scrapyard metals, which will typically bring the highest price per pound?\nA. Aluminum\nB. Brass\nC. Copper\nD. Stainless steel",
-        "Literally meaning “outside the work,” what French term refers to a small dish served before the main course?",
-        "First there was “Barbenheimer.” Now there’s what fan-coined portmanteau for the opening of two recent blockbuster movies?",
-        "Thanks in part to the AI boom, rent in what western American city has jumped 22% over the past year after a COVID slump a few years ago?",
-        "The NBA Western Conference’s postseason MVP trophy is named after what Laker whose rivalry with Larry Bird helped revive the league in the 1980s? ",
-        "What South American country technically has two capitals, with Sucre serving as the constitutional capital and La Paz housing the executive and legislative branches?"
+        "In September 1988, Air Canada became the first North American airline to ban what on all of its flights?",
+        "In the original Super Mario Bros., what does Mario jump onto at the end of a typical outdoor level?",
+        "Panthera uncia is the scientific name for what elusive big cat sometimes nicknamed the “ghost of the mountains”?",
+        "The Pritzker Prize is awarded in what profession?",
+        "What big burger chain was founded by Jerry, Jim, Matt, Chad, and Ben Murrell?",
+        "David Webb is the real name of what book and movie character played by Matt Damon?",
+        "What color is the nose of Tony the Tiger, the mascot of Kellogg's Frosted Flakes?"
       ],
       "answers": [
-        "Grass",
-        "Shooting (1896 in Athens, four years before archery debuted in Paris.)",
-        "C. Copper",
-        "Hors d’oeuvre",
-        "Dunesday (for the simultaneous release of Dune: Part Three and Avengers: Doomsday)",
-        "San Francisco (Austin’s has actually declined in the past year)",
-        "Magic Johnson",
-        "Bolivia"
+        "Raleigh",
+        "Smoking",
+        "Flagpole",
+        "Snow Leopard",
+        "Architecture",
+        "Five Guys",
+        "Jason Bourne",
+        "Blue"
       ]
     },
     {
       "number": 2,
-      "title": "Holiday Movie or Hallucination?",
+      "title": "What the Hell Did We Just Say?",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
       "questions": [
-        "The Ghost of Christmas Greg — A woman is visited by the ghost of her college boyfriend, who is determined to find her a new man before Christmas morning.",
-        "A Christmas Caroler for Carol— A recently divorced woman named Carol gets cozy with a sexy dad who won’t stop singing at her door.",
-        "Santa Jaws — A teenager who wishes his family would leave him alone for Christmas gets his wish when a murderous shark begins picking them off one by one.",
-        "Hot Frosty — A young widow uses a magical scarf to bring a snowman to life in the form of a muscular, emotionally available man.",
-        "A Recipe for Seduction — A wealthy woman's plans to marry off her daughter are complicated by the arrival of a sexy young Colonel Sanders.",
-        "A Very N’Sync Christmas — When a snowstorm grounds their private jet on Christmas Eve, N’Sync must help a children's choir win a singing competition.",
-        "The Merry Gentlemen — A former Broadway dancer attempts to save her parents' struggling nightclub by recruiting the local hunks for a Christmas-themed male strip show.",
-        "O Holy Fright — A group of teenagers who steal the baby Jesus from a small-town Nativity scene are hunted down by three mysterious men bearing gifts."
+        "If you’re trying to improve your appearance, get eight hours of sleep or increase your fiber intake, what seven-letter suffix can you tack onto pretty much anything you're trying to optimize?",
+        "According to Gen Z slang, if you bring your significantly more attractive friend to the bar and they make you look like a bridge troll by comparison, what are they doing to you?\nA. Mewing\nB. Mogging\nC. Glazing",
+        "In a sign of the times, Cambridge Dictionary selected what five-letter Word of the Year that also fills in the blank in the chorus of a 2008 Killers hit, “Are we _____ or are we dancer?”",
+        "What two-word facility houses rows of servers that keep cloud services running—and keeps getting bigger as AI gets hungrier?",
+        "What’s the unflattering two-word nickname for camera-equipped smart eyewear like Meta's Ray-Bans, which can be used to secretly record strangers?\nA. Pervert Glasses\nB. Peeper Keepers\nC. Spy Eyes",
+        "What short pause in a sports match gives players time to drink fluids, and was added after it became routine at the 2026 World Cup?",
+        "What ten-letter term describes a soap opera filmed vertically for smartphones, with episodes often lasting just a minute or two?",
+        "If your nephew says you’re “not getting the meme,” what short slang label might he stick on you?"
       ],
       "answers": [
-        "FAKE",
-        "FAKE",
-        "REAL –(Syfy, 2018).",
-        "REAL (Netflix, 2024)",
-        "REAL — Lifetime, 2020 (Colonel Sanders is played by Mario Lopez.)",
-        "FAKE",
-        "REAL Netflix, 2024.",
-        "FAKE"
+        "Maxxing",
+        "B. Mogging",
+        "Human",
+        "Data Center",
+        "A. Pervert Glasses",
+        "Hydration break",
+        "Microdrama",
+        "Unc"
       ]
     },
     {
       "number": 3,
-      "title": "Santa's Sleigh Miles",
+      "title": "Find the Connection",
       "pointsPerCorrect": 1,
       "maxPoints": 8,
       "jokerAllowed": true,
-      "scoringType": "chooseAny",
-      "requiredAnswers": 8,
-      "acceptedAnswerCount": 10,
-      "answers": [
-        "China",
-        "India",
-        "United States",
-        "Russia",
-        "Brazil",
-        "Indonesia",
-        "Canada",
-        "Democratic Republic of the Congo",
-        "Mexico",
-        "Nigeria"
+      "questions": [
+        "Despite its name, you probably don’t want to eat the small, sour fruit from this type of Malus tree—they are often red but not delicious.",
+        "What do you call a flattened portion of ground meat used in a hamburger?",
+        "What stage name did Moses Horwitz use as one of the Three Stooges?",
+        "Someone who is considered Flemish is from what region of Belgium?",
+        "What is the name of the ghostly truck driver who gives Pee-Wee a ride in Pee-wee's Big Adventure?",
+        "What wrestling hold applied from behind shares its name with a 2006 film in which Ryan Gosling plays a drug-addicted middle school teacher?",
+        "In what 2012 historical horror film does the 16th president of the United States moonlight as a slayer of the undead?",
+        "Find the Connection:"
       ],
-      "prompt": "Imagine that everyone in the world celebrates Christmas, everyone made the nice list, and Santa has to personally deliver a present to every single person on Earth.\nBased on each country's total geographical area and population, we've calculated which countries would theoretically take Santa the longest to cover on Christmas Eve. So the formula is: Total delivery distance = Population × Average distance between people",
-      "scoringNote": "Packet lists top ten but does not state number of guesses; normal eight-answer slip assumed. Count unique countries in any order; accept USA/US, DRC/DR Congo. Australia and Pakistan just missed the cut. Host may confirm 10 guesses if desired."
-    },
-    {
-      "number": 4,
-      "title": "Christmas Lost & Found",
-      "pointsPerCorrect": 1,
-      "maxPoints": 8,
-      "jokerAllowed": true,
-      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Lost+and+Found",
-      "videoDirectUrlVerified": false,
       "answers": [
-        "A Charlie Brown Christmas",
-        "National Lampoon’s Christmas Vacation",
-        "Elf",
-        "Home Alone",
-        "It’s a Wonderful Life",
-        "How the Grinch Stole Christmas!",
-        "A Christmas Story",
-        "The Santa Clause"
+        "Crabapple",
+        "Patty",
+        "Moe",
+        "Flanders",
+        "Large Marge",
+        "Half Nelson",
+        "Abraham Lincoln: Vampire Hunter",
+        "Simpsons characters (Edna Krabappel, Patty Bouvier, Moe Szyslak, Ned Flanders, Marge Simpson, Nelson Muntz, Abraham (Grandpa) Simpson)"
       ]
     },
     {
+      "number": 4,
+      "title": "Some Bunny That I Used to Know",
+      "pointsPerCorrect": 1,
+      "maxPoints": 8,
+      "jokerAllowed": true,
+      "questions": [
+        "Rabbit 1 — identify the character.",
+        "Rabbit 2 — identify the character.",
+        "Rabbit 3 — identify the character.",
+        "Rabbit 4 — identify the character.",
+        "Rabbit 5 — identify the character.",
+        "Rabbit 6 — identify the character.",
+        "Rabbit 7 — identify the character.",
+        "Rabbit 8 — identify the character."
+      ],
+      "answers": [
+        "Thumper — Bambi",
+        "Roger Rabbit — Who Framed Roger Rabbit",
+        "Trix Rabbit — Trix cereal",
+        "The Killer Rabbit of Caerbannog — (Accept Monty Python Rabbit)",
+        "The Velveteen Rabbit",
+        "Lola Bunny — Space Jam",
+        "Energizer Bunny",
+        "The White Rabbit — Alice in Wonderland"
+      ],
+      "videoSearchUrl": "https://www.youtube.com/results?search_query=Dirty+South+Trivia+Some+Bunny",
+      "videoDirectUrlVerified": false,
+      "scoringNote": "Accept recognizable rabbit names; accept Monty Python Rabbit for #4."
+    },
+    {
       "number": 5,
-      "title": "Guess Who?",
+      "title": "Guess Who",
       "scoringType": "guessWho",
       "maxPoints": 10,
       "jokerAllowed": false,
       "clues": [
-        "10 pts - He was born in late 18th century England. As a boy, he spent Christmas alone at boarding school until his sister Fan arrived one year to take him home.",
-        "8 pts - As a young man he worked for Mr. Fezziwig and fell in love with a girl named Bella. However, his professional ambition grew too large and created a rift between them, ultimately leading to the end of their relationship, on Christmas.",
-        "6 pts - As an adult, he became a successful wealthy businessman and moneylender due to his tight-fisted practices and greed. His employees, like his clerk Bob Cratchit, are barely paid enough to get by.",
-        "4 pts - On the night of Christmas Eve he is visited by three spirits, representing Christmases past, present, and future. The spirits show him the pain he’s been through, the pain he’s causing others, and the dire consequences if he doesn’t alter the course of his life, ultimately leading to a dramatic change of heart and attitude. ",
-        "2 pts - A character in Charles Dickens’ A Christmas Carol, his last name has become a synonym for miser. On screen, he or a modernized version of him has been played by Michael Caine, Patrick Stewart, Bill Murray, and James Earl Jones."
+        "Born in 1994, my father was a truck driver, my mother was a schoolteacher, and I sang in my Catholic church choir until I was 13, and I haven’t stopped singing since.",
+        "While studying audiovisual communications in college, I worked as a grocery bagger at a supermarket chain called Econo, which is everywhere on the island where I grew up.",
+        "In 2023, I defeated professional wrestler Damian Priest in a WWE street fight after bringing a shopping cart full of weapons into the arena.",
+        "My real name is Benito Antonio Martínez Ocasio, and I teamed up with Cardi B and J Balvin on the 2018 hit “I Like It.”",
+        "I'm the Puerto Rican reggaeton superstar who headlined the 2026 Super Bowl halftime show."
       ],
       "pointsByClue": [
         10,
@@ -129,36 +143,35 @@
         2
       ],
       "answers": [
-        "Ebenezer Scrooge"
+        "Bad Bunny"
       ],
-      "sourceSpelling": "Ebeneezer Scrooge",
-      "scoringNote": "One guess per team, award clue value if correct, otherwise zero. No Joker."
+      "scoringNote": "One guess per team at the submitted clue value; wrong answer zero. No Joker."
     },
     {
       "number": 6,
-      "title": "The Naughty List",
+      "title": "To the Letter",
       "pointsPerCorrect": 2,
       "maxPoints": 16,
-      "jokerAllowed": false,
+      "jokerAllowed": true,
       "questions": [
-        "What is the opening lyric of the 1945 holiday classic made famous by Nat King Cole that is often mistaken for its actual title, The Christmas Song?",
-        "It's a thick piece of wood that Europeans traditionally bring inside on Christmas Eve and try to keep going all night.",
-        "What Christmas carol was originally published in Latin in 1751 as \"Adeste Fideles\"",
-        "What snack is Nicolas Cage referring to in the movie Con-Air when he reads this letter from his wife: “Those pink coconut things have made me quite popular. Met a guy just the other day, Baby-O. He sure does love 'em.”",
-        "In what traditional Xmas production would you find a fight with the Mouse King in Act I?",
-        "In Mary Shelley's Frankenstein, Captain Robert Walton risks the lives of his entire crew in his pursuit of what?",
-        "It’s what Eartha Kitt repeatedly asks Santa to do in the song Santa Baby.",
-        "It's something you put in your mouth every December that's thick, creamy, and frequently spiked."
+        "What letter is represented by three dots in Morse code?",
+        "In baseball scorekeeping, what letter denotes a strikeout?",
+        "Which letter indicates the largest common consumer-grade batteries?",
+        "In musical notation, what note comes after F?",
+        "What is the symbol for Tungsten on the table of elements?",
+        "On most computer keyboards, what letter is directly to the right of the letter V?",
+        "Which letter is used most often per the Oxford English dictionary, appearing in more than 11% of all words?",
+        "What is the only 8-point letter in Scrabble?"
       ],
       "answers": [
-        "Chestnuts Roasting On an Open Fire",
-        "Yule Log",
-        "O Come, All Ye Faithful",
-        "Sno-Balls",
-        "The Nutcracker",
-        "The North Pole",
-        "Hurry Down the Chimney Tonight",
-        "Eggnog"
+        "S",
+        "K",
+        "D",
+        "G",
+        "W (Because it was Wolfram, originally)",
+        "B",
+        "E",
+        "X"
       ]
     }
   ],
@@ -167,29 +180,31 @@
       "R1",
       "R2",
       "R3",
-      "R4"
-    ],
-    "notAllowed": [
-      "R5",
+      "R4",
       "R6"
     ],
-    "maxPerfectTotal": 66
+    "notAllowed": [
+      "R5"
+    ],
+    "maxPerfectTotal": 74
   },
   "tiebreaker": {
-    "question": "In 2023, an American man named Joel Strasser set a Guinness World Record by hanging how many candy canes from his beard?",
-    "answer": 187,
+    "question": "In pounds, how much does the Times Square New Year's Eve ball weigh?",
+    "answer": 12350,
+    "unit": "pounds",
     "closestWins": true,
     "priceIsRightRules": false
   },
   "optionalMiniGames": [
     {
-      "title": "Mini Game 1 – FILL IN THE BLANK: Santa has officially placed you on the Naughty List for ________.",
+      "title": "New Year's Resolution in the form of a song title",
       "scored": false
     },
     {
-      "title": "Mini Game 2 – Music",
+      "title": "Party Starters",
       "scored": false,
-      "trackCount": 10
+      "trackCount": 10,
+      "audioFolder": "/Wild Heaven/Pub 665/Mini Game"
     }
   ]
 }
