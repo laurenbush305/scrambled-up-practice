@@ -1,17 +1,17 @@
 {
   "serverId": "pub665-20261229",
-  "revision": 6,
-  "updatedAt": "2026-12-30T00:45:37.241Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T00:55:54.938Z",
   "teams": [
     {
       "name": "Quizter Rogers Neighborhood",
       "r1": 6,
       "r2": 5,
       "r3": 6,
-      "r4": null,
+      "r4": 7,
       "r5": null,
       "r6": null,
-      "joker": ""
+      "joker": "R4"
     },
     {
       "name": "Island Sting",
@@ -38,7 +38,7 @@
       "r1": 7,
       "r2": 8,
       "r3": 7,
-      "r4": null,
+      "r4": 8,
       "r5": null,
       "r6": null,
       "joker": "R2"
