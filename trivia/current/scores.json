@@ -1,6 +1,47 @@
 {
   "serverId": "pub665-20261229",
-  "revision": 0,
-  "updatedAt": "2026-12-29T17:08:31.800Z",
-  "teams": []
+  "revision": 1,
+  "updatedAt": "2026-12-30T00:18:54.404Z",
+  "teams": [
+    {
+      "name": "Quizter Rogers Neighborhood",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Island Sting",
+      "r1": 2,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Stupid Flanders",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "She's From Epiphany",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    }
+  ]
 }
