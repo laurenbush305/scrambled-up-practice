@@ -1,12 +1,12 @@
 {
   "serverId": "pub665-20261229",
-  "revision": 2,
-  "updatedAt": "2026-12-30T00:29:51.682Z",
+  "revision": 3,
+  "updatedAt": "2026-12-30T00:30:28.486Z",
   "teams": [
     {
       "name": "Quizter Rogers Neighborhood",
       "r1": 6,
-      "r2": null,
+      "r2": 5,
       "r3": null,
       "r4": null,
       "r5": null,
