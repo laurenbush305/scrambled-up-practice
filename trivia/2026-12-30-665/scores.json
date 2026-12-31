@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 8,
-  "updatedAt": "2026-12-31T00:44:39.775Z",
+  "revision": 9,
+  "updatedAt": "2026-12-31T00:46:04.868Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -17,7 +17,7 @@
       "name": "Mouth Stuff Only",
       "r1": 7,
       "r2": 6,
-      "r3": null,
+      "r3": 7,
       "r4": null,
       "r5": null,
       "r6": null,
