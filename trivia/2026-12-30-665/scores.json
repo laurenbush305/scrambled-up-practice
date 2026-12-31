@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 3,
-  "updatedAt": "2026-12-31T00:18:05.711Z",
+  "revision": 4,
+  "updatedAt": "2026-12-31T00:20:02.273Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -55,6 +55,16 @@
     },
     {
       "name": "Trump - My MIL Has Drones",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "2027: The Year of the Hoe",
       "r1": 7,
       "r2": null,
       "r3": null,
