@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 5,
-  "updatedAt": "2026-12-31T00:30:55.456Z",
+  "revision": 6,
+  "updatedAt": "2026-12-31T00:32:37.643Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -56,7 +56,7 @@
     {
       "name": "Trump - My MIL Has Drones",
       "r1": 7,
-      "r2": null,
+      "r2": 8,
       "r3": null,
       "r4": null,
       "r5": null,
