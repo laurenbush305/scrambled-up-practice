@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 1,
-  "updatedAt": "2026-12-31T00:17:09.375Z",
+  "revision": 2,
+  "updatedAt": "2026-12-31T00:17:38.503Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -35,6 +35,16 @@
     },
     {
       "name": "Table for Two",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Show Us Your Kitties",
       "r1": 6,
       "r2": null,
       "r3": null,
