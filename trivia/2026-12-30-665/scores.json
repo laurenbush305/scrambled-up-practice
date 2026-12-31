@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 15,
-  "updatedAt": "2026-12-31T01:13:14.488Z",
+  "revision": 16,
+  "updatedAt": "2026-12-31T01:15:37.067Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -19,7 +19,7 @@
       "r2": 6,
       "r3": 7,
       "r4": 8,
-      "r5": null,
+      "r5": 10,
       "r6": null,
       "joker": "R4"
     },
