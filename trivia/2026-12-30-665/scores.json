@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 2,
-  "updatedAt": "2026-12-31T00:17:38.503Z",
+  "revision": 3,
+  "updatedAt": "2026-12-31T00:18:05.711Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -46,6 +46,16 @@
     {
       "name": "Show Us Your Kitties",
       "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Trump - My MIL Has Drones",
+      "r1": 7,
       "r2": null,
       "r3": null,
       "r4": null,
