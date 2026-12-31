@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 11,
-  "updatedAt": "2026-12-31T01:01:22.374Z",
+  "revision": 12,
+  "updatedAt": "2026-12-31T01:02:25.614Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -58,10 +58,10 @@
       "r1": 7,
       "r2": 8,
       "r3": 7,
-      "r4": null,
+      "r4": 8,
       "r5": null,
       "r6": null,
-      "joker": ""
+      "joker": "R4"
     },
     {
       "name": "2027: The Year of the Hoe",
