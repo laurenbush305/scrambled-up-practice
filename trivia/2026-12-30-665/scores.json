@@ -1,7 +1,7 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 19,
-  "updatedAt": "2026-12-31T01:36:27.282Z",
+  "revision": 20,
+  "updatedAt": "2026-12-31T01:44:32.357Z",
   "teams": [
     {
       "name": "It's a Team!",
@@ -73,5 +73,13 @@
       "r6": 14,
       "joker": "R3"
     }
-  ]
+  ],
+  "tiebreaker": {
+    "answer": 12350,
+    "guesses": {
+      "Mouth Stuff Only": 1469,
+      "2027: The Year of the Hoe": 3569
+    },
+    "winner": "2027: The Year of the Hoe"
+  }
 }
