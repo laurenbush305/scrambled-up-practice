@@ -1,6 +1,47 @@
 {
   "serverId": "pub665-20261230-close-company",
-  "revision": 0,
-  "updatedAt": "2026-12-30T23:56:29.194Z",
-  "teams": []
+  "revision": 1,
+  "updatedAt": "2026-12-31T00:17:09.375Z",
+  "teams": [
+    {
+      "name": "It's a Team!",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Mouth Stuff Only",
+      "r1": 7,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Quiz Khalifa",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    },
+    {
+      "name": "Table for Two",
+      "r1": 6,
+      "r2": null,
+      "r3": null,
+      "r4": null,
+      "r5": null,
+      "r6": null,
+      "joker": ""
+    }
+  ]
 }
